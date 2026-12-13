@@ -73,12 +73,12 @@ export const PAGE_TITLES: Record<PageId, Record<Language, string>> = {
 export const NAV_LABELS = {
   fr: {
     home: 'Accueil',
-    experiences: 'Expériences',
+    experiences: 'Expériences professionnelles',
     lacroix: 'La Croix · 2026',
     windsupport: 'Wind Support · 2024',
     fms: 'Fondation Shoah · 2023',
+    engagements: 'Engagements associatifs',
     formation: 'Formation',
-    engagements: 'Engagements',
     recommandations: 'Recommandations',
     contact: 'Me contacter',
     contactNav: 'Contact & CV',
@@ -86,12 +86,12 @@ export const NAV_LABELS = {
   },
   en: {
     home: 'Home',
-    experiences: 'Experiences',
+    experiences: 'Professional Experiences',
     lacroix: 'La Croix · 2026',
     windsupport: 'Wind Support · 2024',
     fms: 'FMS · 2023',
+    engagements: 'Community Engagements',
     formation: 'Education',
-    engagements: 'Leadership',
     recommandations: 'Recommendations',
     contact: 'Contact me',
     contactNav: 'Contact & Resume',
@@ -114,7 +114,6 @@ export const FOOTER_COPY = {
 
 export const HOME_COPY = {
   fr: {
-    heroTitle: '« Le marketing, avec un regard international. »',
     heroSub:
       'Étudiante en 5ème année à l’EFAP Paris (parcours 100 % en anglais), Louise allie pilotage de campagnes 360°, stratégie de marque et expérience internationale entre Paris, New York, Milan et Elche. Disponible à partir d’avril 2027.',
     heroCtaExp: 'Découvrir les stages',
@@ -126,8 +125,6 @@ export const HOME_COPY = {
       'Événementiel International',
       'Paris · New York · Milan · Elche',
     ],
-    manifTitle: 'Un marketing pensé pour les marchés internationaux.',
-    manifSub: 'pour transformer chaque nuance culturelle en levier de croissance',
     manifBody:
       'Ayant grandi en Suisse alémanique et vécu dans quatre pays, j’ai pris conscience qu’un marketing pertinent repose sur une compréhension fine de son public et de ses habitudes culturelles. Forte d’expériences à Paris et à New York au sein de médias, de fondations et d’équipes internationales, j’aspire à piloter des campagnes produits porteuses de sens et d’impact.',
     kpis: [
@@ -198,7 +195,6 @@ export const HOME_COPY = {
     ],
   },
   en: {
-    heroTitle: '« Marketing, through an international lens. »',
     heroSub:
       '5th-year student at EFAP Paris (100% English track), Louise combines 360° campaign management, brand strategy, and international experience across Paris, New York, Milan, and Elche. Available from April 2027.',
     heroCtaExp: 'Explore internships',
@@ -210,8 +206,6 @@ export const HOME_COPY = {
       'International Events',
       'Paris · New York · Milan · Elche',
     ],
-    manifTitle: 'Marketing designed for international markets.',
-    manifSub: 'turning every cultural nuance into a lever for growth',
     manifBody:
       'Having grown up in German-speaking Switzerland and lived in four countries, I realized that relevant marketing relies on a deep understanding of its audience and cultural habits. With experience in Paris and New York across media, foundations, and international teams, I aim to lead meaningful, high-impact product campaigns.',
     kpis: [

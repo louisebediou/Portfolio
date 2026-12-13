@@ -13,46 +13,44 @@ export function HomePage({ lang, onNavigate, onOpenLightbox }: HomePageProps) {
 
   return (
     <>
-      {/* HERO SECTION (16:9 Desktop Video, 9:16 Mobile Video) */}
-      <section className="relative w-full bg-[#F2F0EC] overflow-hidden border-b border-[#E5E2DC]">
-        <video
-          src="/assets/aistudio/Louise_Bediou_ecriture_attachee_187afe4c.mp4"
-          autoPlay
-          loop
-          muted
-          playsInline
-          aria-label={
-            lang === 'en'
-              ? 'Video presentation of Louise Bediou'
-              : 'Présentation vidéo de Louise Bediou'
-          }
-          className="hidden md:block w-full aspect-video object-cover"
-        />
-        <video
-          src="/assets/aistudio/Louise_Bediou_vertical_9x16_e2adf4a6.mp4"
-          autoPlay
-          loop
-          muted
-          playsInline
-          aria-label={
-            lang === 'en'
-              ? 'Vertical video presentation of Louise Bediou'
-              : 'Vidéo de présentation verticale de Louise Bediou'
-          }
-          className="block md:hidden w-full aspect-[9/16] object-cover"
-        />
+      {/* HERO SECTION (Full uncropped 16:9 Desktop Video & 9:16 Mobile Video) */}
+      <section className="w-full bg-[#FAF9F6] border-b border-[#E5E2DC]">
+        <div className="w-full bg-[#1B1917]">
+          <video
+            src="/assets/aistudio/Louise_Bediou_ecriture_attachee_187afe4c.mp4"
+            autoPlay
+            loop
+            muted
+            playsInline
+            aria-label={
+              lang === 'en'
+                ? 'Video presentation of Louise Bediou'
+                : 'Présentation vidéo de Louise Bediou'
+            }
+            className="hidden md:block w-full max-h-[calc(100svh-4.5rem)] mx-auto object-contain"
+          />
+          <video
+            src="/assets/aistudio/Louise_Bediou_vertical_9x16_e2adf4a6.mp4"
+            autoPlay
+            loop
+            muted
+            playsInline
+            aria-label={
+              lang === 'en'
+                ? 'Vertical video presentation of Louise Bediou'
+                : 'Vidéo de présentation verticale de Louise Bediou'
+            }
+            className="block md:hidden w-full max-h-[calc(100svh-4.5rem)] mx-auto object-contain"
+          />
+        </div>
 
-        {/* Bottom Editorial Overlay (below video on mobile so 9:16 title stays unobstructed, docked bottom on desktop) */}
-        <div className="relative md:absolute md:inset-x-0 md:bottom-0 bg-[#FAF9F6]/92 backdrop-blur-sm border-t border-[#E5E2DC]">
-          <div className="max-w-7xl mx-auto px-6 md:px-8 py-6 md:py-7 flex flex-col lg:flex-row lg:items-end justify-between gap-6">
-            <div className="flex flex-col gap-2 max-w-2xl">
-              <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl font-medium tracking-tight text-[#141517] text-balance">
-                {t.heroTitle}
-              </h1>
-              <p className="text-base sm:text-lg text-[#5B5955] max-w-prose text-pretty leading-relaxed">
-                {t.heroSub}
-              </p>
-            </div>
+        {/* Editorial Intro Bar below video so 100% of the video stays unobstructed */}
+        <div className="bg-[#FAF9F6] border-t border-[#E5E2DC]">
+          <div className="max-w-7xl mx-auto px-6 md:px-8 py-6 md:py-7 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <h1 className="sr-only">Louise Bediou</h1>
+            <p className="text-base sm:text-lg text-[#2C2B28] max-w-2xl text-pretty leading-relaxed">
+              {t.heroSub}
+            </p>
 
             <div className="flex flex-wrap items-center gap-3 shrink-0">
               <button
@@ -119,15 +117,6 @@ export function HomePage({ lang, onNavigate, onOpenLightbox }: HomePageProps) {
             </div>
 
             <div className="lg:col-span-7 flex flex-col gap-6">
-              <div className="flex flex-col gap-2">
-                <h2 className="font-serif text-3xl sm:text-4xl font-medium tracking-tight text-[#141517] text-balance">
-                  {t.manifTitle}
-                </h2>
-                <p className="font-serif italic text-xl sm:text-2xl text-[#8E5D6E]">
-                  {t.manifSub}
-                </p>
-              </div>
-
               <p className="text-sm sm:text-base text-[#2C2B28] max-w-prose text-pretty leading-relaxed">
                 {t.manifBody}
               </p>
@@ -169,29 +158,81 @@ export function HomePage({ lang, onNavigate, onOpenLightbox }: HomePageProps) {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
-            {t.chapters.map((chapter) => (
-              <button
-                key={chapter.id}
-                type="button"
-                onClick={() => onNavigate(chapter.id)}
-                className="text-left h-full bg-white border border-[#E5E2DC] rounded-2xl p-6 flex flex-col justify-between gap-4 hover:border-[#8E5D6E] transition-colors duration-150 cursor-pointer"
-              >
-                <div className="flex flex-col gap-2">
-                  <span className="font-mono text-[11px] text-[#8E5D6E]">
-                    {chapter.eyebrow}
+            {t.chapters.map((chapter) => {
+              const expLogos: Partial<
+                Record<PageId, { src: string; alt: string; box: string }[]>
+              > = {
+                lacroix: [
+                  {
+                    src: '/assets/logos/lacroix.svg',
+                    alt: 'Logo La Croix',
+                    box: 'h-7 w-20 px-2 py-1',
+                  },
+                  {
+                    src: '/assets/logos/bayard.svg',
+                    alt: 'Logo Groupe Bayard',
+                    box: 'h-6 w-20 px-2 py-1',
+                  },
+                ],
+                windsupport: [
+                  {
+                    src: '/assets/logos/windsupport.png',
+                    alt: 'Logo Wind Support NYC',
+                    box: 'h-9 w-20 px-2 py-1.5',
+                  },
+                ],
+                fms: [
+                  {
+                    src: '/assets/logos/fms.png',
+                    alt: 'Logo Fondation pour la Mémoire de la Shoah',
+                    box: 'h-9 w-9 p-1',
+                  },
+                ],
+              };
+              const logos = expLogos[chapter.id];
+
+              return (
+                <button
+                  key={chapter.id}
+                  type="button"
+                  onClick={() => onNavigate(chapter.id)}
+                  className="text-left h-full bg-white border border-[#E5E2DC] rounded-2xl p-6 flex flex-col justify-between gap-4 hover:border-[#8E5D6E] transition-colors duration-150 cursor-pointer"
+                >
+                  <div className="flex flex-col gap-2">
+                    <div className="flex items-start justify-between gap-3">
+                      <span className="font-mono text-[11px] text-[#8E5D6E]">
+                        {chapter.eyebrow}
+                      </span>
+                      {logos && (
+                        <span className="flex flex-col gap-1 shrink-0 items-end">
+                          {logos.map((logo) => (
+                            <span
+                              key={logo.src}
+                              className={`${logo.box} rounded-lg border border-[#E5E2DC] bg-white flex items-center justify-center`}
+                            >
+                              <img
+                                src={logo.src}
+                                alt={logo.alt}
+                                className="max-h-full max-w-full object-contain"
+                              />
+                            </span>
+                          ))}
+                        </span>
+                      )}
+                    </div>
+                    <h3 className="font-serif text-xl font-medium tracking-tight text-[#141517]">
+                      {chapter.title}
+                    </h3>
+                    <p className="text-sm text-[#5B5955] leading-relaxed">
+                      {chapter.body}
+                    </p>
+                  </div>
+                  <span className="text-xs font-medium text-[#8E5D6E]">
+                    {t.seePage}
                   </span>
-                  <h3 className="font-serif text-xl font-medium tracking-tight text-[#141517]">
-                    {chapter.title}
-                  </h3>
-                  <p className="text-sm text-[#5B5955] leading-relaxed">
-                    {chapter.body}
-                  </p>
-                </div>
-                <span className="text-xs font-medium text-[#8E5D6E]">
-                  {t.seePage}
-                </span>
-              </button>
-            ))}
+                </button>
+              );
+            })}
           </div>
         </div>
       </section>

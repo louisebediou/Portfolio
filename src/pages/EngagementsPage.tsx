@@ -17,8 +17,8 @@ export function EngagementsPage({
   const t =
     lang === 'en'
       ? {
-          ch: 'Leadership',
-          title: 'Engagement & Leadership',
+          ch: 'Community Engagements',
+          title: 'Community Engagements & Leadership',
           sub: 'European, community, and student leadership initiatives.',
           e1TitlePrefix: 'EMEA Ambassador · NewFutures Project — ',
           e1Org: 'Chance',
@@ -49,7 +49,7 @@ export function EngagementsPage({
             },
             {
               title: 'Events Coordinator',
-              period: '2022 – Jan. 2024',
+              period: 'November 2022 – Jan. 2024',
               desc: 'Designed and organized student events (masterclasses, internship speed-dating, afterworks, boat parties…) and managed event budgets.',
             },
           ],
@@ -65,8 +65,8 @@ export function EngagementsPage({
             'Civic engagement and participation in historical transmission and remembrance initiatives.',
         }
       : {
-          ch: 'Engagements',
-          title: 'Engagements & Leadership',
+          ch: 'Engagements associatifs',
+          title: 'Engagements associatifs & Leadership',
           sub: 'Initiatives européennes, associatives et étudiantes.',
           e1TitlePrefix: 'Ambassadrice EMEA · Projet NewFutures — ',
           e1Org: 'Chance',
@@ -97,7 +97,7 @@ export function EngagementsPage({
             },
             {
               title: 'Coordinatrice événementielle',
-              period: '2022 – Jan. 2024',
+              period: 'Novembre 2022 – Jan. 2024',
               desc: "Conception et organisation d'événements étudiants (masterclasses, speed-datings stages, afterworks, soirées bateau…) et gestion des budgets.",
             },
           ],
@@ -155,29 +155,40 @@ export function EngagementsPage({
               }
             />
             <div className="p-6 flex flex-col gap-3 flex-1">
-              <span className="font-mono text-xs text-[#8E5D6E]">
-                2026 ·{' '}
-                <a
-                  href="https://www.chance.co/en/ambassador/chance-collective"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={linkClass}
-                >
-                  Chance Collective
-                </a>{' '}
-                · Google.org
-              </span>
-              <h2 className="font-serif text-xl font-medium tracking-tight text-[#141517]">
-                {t.e1TitlePrefix}
-                <a
-                  href="https://www.chance.co/en/ambassador/chance-collective"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={linkClass}
-                >
-                  {t.e1Org}
-                </a>
-              </h2>
+              <div className="flex items-start justify-between gap-4">
+                <div className="flex flex-col gap-2 min-w-0">
+                  <span className="font-mono text-xs text-[#8E5D6E]">
+                    2026 ·{' '}
+                    <a
+                      href="https://www.chance.co/en/ambassador/chance-collective"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={linkClass}
+                    >
+                      Chance Collective
+                    </a>{' '}
+                    · Google.org
+                  </span>
+                  <h2 className="font-serif text-xl font-medium tracking-tight text-[#141517]">
+                    {t.e1TitlePrefix}
+                    <a
+                      href="https://www.chance.co/en/ambassador/chance-collective"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={linkClass}
+                    >
+                      {t.e1Org}
+                    </a>
+                  </h2>
+                </div>
+                <div className="w-20 h-11 rounded-xl border border-[#E5E2DC] bg-white px-2.5 py-2 flex items-center justify-center shrink-0">
+                  <img
+                    src="/assets/logos/chance.avif"
+                    alt="Logo Chance"
+                    className="max-h-full max-w-full object-contain"
+                  />
+                </div>
+              </div>
               <p className="text-sm text-[#2C2B28] leading-relaxed">
                 {t.e1Desc}
               </p>
@@ -200,20 +211,31 @@ export function EngagementsPage({
               }
             />
             <div className="p-6 flex flex-col gap-3 flex-1">
-              <span className="font-mono text-xs text-[#8E5D6E]">
-                {t.fdnuEyebrow}
-              </span>
-              <h2 className="font-serif text-xl font-medium tracking-tight text-[#141517]">
-                {t.fdnuTitlePrefix}
-                <a
-                  href="https://fdnu.fr/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={linkClass}
-                >
-                  {t.fdnuOrg}
-                </a>
-              </h2>
+              <div className="flex items-start justify-between gap-4">
+                <div className="flex flex-col gap-2 min-w-0">
+                  <span className="font-mono text-xs text-[#8E5D6E]">
+                    {t.fdnuEyebrow}
+                  </span>
+                  <h2 className="font-serif text-xl font-medium tracking-tight text-[#141517]">
+                    {t.fdnuTitlePrefix}
+                    <a
+                      href="https://fdnu.fr/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={linkClass}
+                    >
+                      {t.fdnuOrg}
+                    </a>
+                  </h2>
+                </div>
+                <div className="w-11 h-11 rounded-xl border border-[#E5E2DC] bg-[#141517] p-1 flex items-center justify-center shrink-0">
+                  <img
+                    src="/assets/logos/fdnu.png"
+                    alt="Logo FDNU"
+                    className="max-h-full max-w-full object-contain"
+                  />
+                </div>
+              </div>
               <p className="text-sm text-[#2C2B28] leading-relaxed">
                 {t.fdnuDesc}
               </p>
@@ -223,21 +245,30 @@ export function EngagementsPage({
 
         {/* ASAP (BDE) */}
         <article className="bg-white border border-[#E5E2DC] rounded-2xl p-6 md:p-8 flex flex-col gap-6">
-          <header className="flex flex-col gap-1 border-b border-[#E5E2DC] pb-4">
-            <span className="font-mono text-xs text-[#8E5D6E] tabular-nums">
-              2022 – 2024
-            </span>
-            <h2 className="font-serif text-xl sm:text-2xl font-medium tracking-tight text-[#141517]">
-              <a
-                href="https://www.linkedin.com/company/asapedh"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={linkClass}
-              >
-                {t.asapOrg}
-              </a>{' '}
-              · {t.asapSubtitle}
-            </h2>
+          <header className="flex items-start justify-between gap-4 border-b border-[#E5E2DC] pb-4">
+            <div className="flex flex-col gap-1 min-w-0">
+              <span className="font-mono text-xs text-[#8E5D6E] tabular-nums">
+                2022 – 2024
+              </span>
+              <h2 className="font-serif text-xl sm:text-2xl font-medium tracking-tight text-[#141517]">
+                <a
+                  href="https://www.linkedin.com/company/asapedh"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={linkClass}
+                >
+                  {t.asapOrg}
+                </a>{' '}
+                · {t.asapSubtitle}
+              </h2>
+            </div>
+            <div className="w-16 h-11 rounded-xl border border-[#E5E2DC] bg-[#141517] px-2.5 py-2 flex items-center justify-center shrink-0">
+              <img
+                src="/assets/logos/edh.png"
+                alt="Logo Groupe EDH"
+                className="max-h-full max-w-full object-contain"
+              />
+            </div>
           </header>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
@@ -264,40 +295,62 @@ export function EngagementsPage({
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
           <article className="h-full bg-white border border-[#E5E2DC] rounded-2xl p-6 flex flex-col gap-3">
-            <span className="font-mono text-xs text-[#8E5D6E]">
-              {t.escalEyebrow}
-            </span>
-            <h2 className="font-serif text-lg font-medium tracking-tight text-[#141517]">
-              {t.escalTitlePrefix}
-              <a
-                href="https://www.ouest-france.fr/bretagne/arradon-56610/des-occasions-de-vivre-ensemble-entre-maroc-et-arradon-lassociation-escal-developpe-ses-actions-8cdbeaea-3346-11f1-b090-b59f289742db"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={linkClass}
-              >
-                {t.escalOrg}
-              </a>
-            </h2>
+            <div className="flex items-start justify-between gap-4">
+              <div className="flex flex-col gap-2 min-w-0">
+                <span className="font-mono text-xs text-[#8E5D6E]">
+                  {t.escalEyebrow}
+                </span>
+                <h2 className="font-serif text-lg font-medium tracking-tight text-[#141517]">
+                  {t.escalTitlePrefix}
+                  <a
+                    href="https://www.ouest-france.fr/bretagne/arradon-56610/des-occasions-de-vivre-ensemble-entre-maroc-et-arradon-lassociation-escal-developpe-ses-actions-8cdbeaea-3346-11f1-b090-b59f289742db"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={linkClass}
+                  >
+                    {t.escalOrg}
+                  </a>
+                </h2>
+              </div>
+              <div className="w-16 h-11 rounded-xl border border-[#E5E2DC] bg-white px-1.5 py-1 flex items-center justify-center shrink-0">
+                <img
+                  src="/assets/logos/escal.png"
+                  alt="Logo Association ESCAL"
+                  className="max-h-full max-w-full object-contain"
+                />
+              </div>
+            </div>
             <p className="text-sm text-[#2C2B28] leading-relaxed">
               {t.escalDesc}
             </p>
           </article>
 
           <article className="h-full bg-white border border-[#E5E2DC] rounded-2xl p-6 flex flex-col gap-3">
-            <span className="font-mono text-xs text-[#8E5D6E]">
-              {t.resEyebrow}
-            </span>
-            <h2 className="font-serif text-lg font-medium tracking-tight text-[#141517]">
-              {t.resTitlePrefix}
-              <a
-                href="https://annuaire-entreprises.data.gouv.fr/entreprise/association-nationale-des-descendants-des-medailles-de-la-resistance-francaise-a-n-d-m-r-f-888369188"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={linkClass}
-              >
-                {t.resOrg}
-              </a>
-            </h2>
+            <div className="flex items-start justify-between gap-4">
+              <div className="flex flex-col gap-2 min-w-0">
+                <span className="font-mono text-xs text-[#8E5D6E]">
+                  {t.resEyebrow}
+                </span>
+                <h2 className="font-serif text-lg font-medium tracking-tight text-[#141517]">
+                  {t.resTitlePrefix}
+                  <a
+                    href="https://annuaire-entreprises.data.gouv.fr/entreprise/association-nationale-des-descendants-des-medailles-de-la-resistance-francaise-a-n-d-m-r-f-888369188"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={linkClass}
+                  >
+                    {t.resOrg}
+                  </a>
+                </h2>
+              </div>
+              <div className="w-11 h-11 rounded-xl border border-[#E5E2DC] bg-white p-1 flex items-center justify-center shrink-0">
+                <img
+                  src="/assets/logos/andmrf-medaille.jpg"
+                  alt="Médaille de la Résistance française"
+                  className="max-h-full max-w-full object-contain"
+                />
+              </div>
+            </div>
             <p className="text-sm text-[#2C2B28] leading-relaxed">
               {t.resDesc}
             </p>

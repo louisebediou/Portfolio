@@ -79,7 +79,7 @@ export function Layout({
           {/* Zone 2: Clean single-line navigation links */}
           <nav
             aria-label={lang === 'en' ? 'Primary navigation' : 'Navigation principale'}
-            className="hidden lg:flex items-center gap-6"
+            className="hidden lg:flex items-center gap-5 xl:gap-6"
           >
             {/* Expériences dropdown for the 3 dedicated stage pages */}
             <div className="relative" ref={dropdownRef}>
@@ -135,8 +135,8 @@ export function Layout({
 
             {(
               [
-                { id: 'formation', key: 'formation' },
                 { id: 'engagements', key: 'engagements' },
+                { id: 'formation', key: 'formation' },
                 { id: 'recommandations', key: 'recommandations' },
               ] as { id: PageId; key: 'formation' | 'engagements' | 'recommandations' }[]
             ).map((item) => {
@@ -257,8 +257,8 @@ export function Layout({
             </div>
             {(
               [
-                { id: 'formation', key: 'formation' },
                 { id: 'engagements', key: 'engagements' },
+                { id: 'formation', key: 'formation' },
                 { id: 'recommandations', key: 'recommandations' },
                 { id: 'contact', key: 'contactNav' },
               ] as {

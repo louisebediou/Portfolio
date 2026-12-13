@@ -52,6 +52,15 @@ export function WindSupportPage({
             {
               title: 'Event Organization & Promotion',
               body: 'Contributed to organizing and promoting Skipper Lounge events—from venue setup to guest reception—around the New York arrival of the two transatlantic races.',
+              media: [
+                {
+                  src: IMAGES.wsPoster,
+                  alt: 'Skipper Lounge event schedule poster — Wind Support NYC',
+                  caption: 'Schedule · Skipper Lounge',
+                  subtitle: 'Wind Support · New York (2024)',
+                  fitClass: 'object-cover object-top',
+                },
+              ],
             },
             {
               title: 'Partnerships, Outreach & Marketing Initiatives',
@@ -60,28 +69,62 @@ export function WindSupportPage({
             {
               title: 'Trade Show & Product Launch (New York Boat Show)',
               body: 'Managed the Wind Support booth at the New York Boat Show (Javits Center, Jan 24–28, 2024), launching FinS—an electric marine motor by Paris startup FinX Motors that replaces the propeller with an undulating fin membrane saving up to 30% energy. Prepared the booth and marketing collateral, pitched visitors on-site, collected qualified leads, and ran post-show email follow-up.',
+              fullWidth: true,
             },
             {
               title: 'Social Media, Website & Newsletter',
               body: 'Managed social channels (LinkedIn, Instagram, Twitter/X), updated the WordPress website, and distributed the newsletter with audience-targeted messaging.',
+              fullWidth: true,
+              media: [
+                {
+                  src: IMAGES.wsNl1,
+                  alt: 'Skipper Lounge Newsletter Page 1 — Wind Support NYC',
+                  caption: 'Skipper Lounge Newsletter · Page 1',
+                  subtitle: 'Wind Support · New York (2024)',
+                  fitClass: 'object-cover object-top',
+                },
+                {
+                  src: IMAGES.wsNl2,
+                  alt: 'Skipper Lounge Newsletter Page 2 — Wind Support NYC',
+                  caption: 'Skipper Lounge Newsletter · Page 2',
+                  subtitle: 'Wind Support · New York (2024)',
+                  fitClass: 'object-cover object-top',
+                },
+              ],
             },
             {
               title: 'Communications & Press Relations',
               body: 'Drafted press releases—including the NYC Mayor’s Commendation declaring April 4, 2024 « Wind Support Day ». Designed the newsletter and event posters, and authored the roadbook for Vendée Globe organizers, elected officials, and visiting teams.',
+              fullWidth: true,
+              hasProclamationPdf: true,
+              media: [
+                {
+                  src: IMAGES.wsRoadbook,
+                  alt: 'Roadbook Welcome to New York City — Wind Support & New York Vendée',
+                  caption: 'Roadbook · New York Vendée',
+                  subtitle: 'Wind Support · New York (2024)',
+                  fitClass: 'object-cover',
+                },
+                {
+                  src: IMAGES.wsProclamation,
+                  alt: 'Official Wind Support NYC Day Proclamation by Mayor Eric Adams',
+                  caption: 'Proclamation · Wind Support Day',
+                  subtitle: 'City of New York · April 4, 2024',
+                  fitClass: 'object-cover object-top',
+                },
+              ],
             },
           ],
           wsPdf: 'Press Release · Mayor Eric Adams Proclamation (PDF)',
-          galleryTitle: 'Deliverables & Official Documents',
-          wsPoster: 'Schedule · Skipper Lounge',
-          wsRoadbook: 'Roadbook · New York Vendée',
-          wsProc: 'Proclamation · Wind Support Day',
           takeawayTitle: 'Key Takeaways',
           takeawayParagraphs: [
             'This experience taught me that a successful program relies on seamless alignment between events, partnerships, communications, and guest experience. In a close-knit team, I contributed across the full chain: from strategy and prospecting to communications, event setup, and VIP hosting.',
             'That versatility unfolded at the crossroads of sailing, art, culture, clean-tech innovation, and major international sporting events—teaching me to understand an audience thoroughly before speaking to it.',
           ],
-          quote:
-            '“Louise est la meilleure stagiaire avec qui j’aie jamais travaillé. [...] Elle a apporté des idées originales, un jugement sûr et la volonté d’accomplir le travail concret nécessaire à leur réalisation.”',
+          quoteOpen: '“',
+          quoteBold: 'Louise is the best intern I have ever had.',
+          quoteRest:
+            ' [...] She brought original ideas, sound judgment, and the willingness to do the practical work behind them.”',
           quoteAuthor: 'Allicette Torres',
           quoteRole: 'Marketing Director · Former Supervisor, Wind Support NYC',
           prevLabel: 'La Croix · Bayard (2026)',
@@ -120,6 +163,15 @@ export function WindSupportPage({
             {
               title: "Organisation et promotion d'événements",
               body: "Participation à l'organisation et à la promotion des événements du Skipper Lounge, de l'installation jusqu'à l'accueil des invités, dans le cadre de l'accueil à New York des deux courses transatlantiques.",
+              media: [
+                {
+                  src: IMAGES.wsPoster,
+                  alt: 'Affiche Planning du Skipper Lounge — Wind Support NYC',
+                  caption: 'Planning · Skipper Lounge',
+                  subtitle: 'Wind Support · New York (2024)',
+                  fitClass: 'object-cover object-top',
+                },
+              ],
             },
             {
               title: 'Partenariats, prospection et initiatives marketing',
@@ -128,28 +180,62 @@ export function WindSupportPage({
             {
               title: 'Salon et lancement produit (New York Boat Show)',
               body: "Gestion du stand de Wind Support au New York Boat Show (Javits Center, du 24 au 28 janvier 2024), présentant sur le marché américain le FinS, un moteur électrique développé par la start-up parisienne FinX Motors (membrane ondulante remplaçant l'hélice et économisant jusqu'à 30 % d'énergie). Préparation du stand et des supports marketing en amont, démonstration auprès des visiteurs, collecte de contacts qualifiés et relance par e-mail après le salon.",
+              fullWidth: true,
             },
             {
               title: 'Réseaux sociaux, site internet et newsletter',
               body: 'Gestion des réseaux sociaux (LinkedIn, Instagram, Twitter), du site internet et diffusion de la newsletter, avec une communication pensée pour des publics ciblés.',
+              fullWidth: true,
+              media: [
+                {
+                  src: IMAGES.wsNl1,
+                  alt: 'Skipper Lounge Newsletter Page 1 — Wind Support NYC',
+                  caption: 'Skipper Lounge Newsletter · Page 1',
+                  subtitle: 'Wind Support · New York (2024)',
+                  fitClass: 'object-cover object-top',
+                },
+                {
+                  src: IMAGES.wsNl2,
+                  alt: 'Skipper Lounge Newsletter Page 2 — Wind Support NYC',
+                  caption: 'Skipper Lounge Newsletter · Page 2',
+                  subtitle: 'Wind Support · New York (2024)',
+                  fitClass: 'object-cover object-top',
+                },
+              ],
             },
             {
               title: 'Communication et relations presse',
               body: "Rédaction de communiqués de presse, dont celui sur la distinction de la mairie de New York, qui a déclaré le 4 avril 2024 « Wind Support Day ». Conception de la newsletter et des affiches de programmation et rédaction du roadbook destiné à l'organisation du Vendée Globe, aux élus et aux équipes (skippers, etc.) venant à New York.",
+              fullWidth: true,
+              hasProclamationPdf: true,
+              media: [
+                {
+                  src: IMAGES.wsRoadbook,
+                  alt: 'Roadbook Welcome to New York City — Wind Support & New York Vendée',
+                  caption: 'Roadbook · New York Vendée',
+                  subtitle: 'Wind Support · New York (2024)',
+                  fitClass: 'object-cover',
+                },
+                {
+                  src: IMAGES.wsProclamation,
+                  alt: 'Proclamation officielle Wind Support NYC Day par le Maire Eric Adams',
+                  caption: 'Proclamation · Wind Support Day',
+                  subtitle: 'City of New York · April 4, 2024',
+                  fitClass: 'object-cover object-top',
+                },
+              ],
             },
           ],
           wsPdf: 'Communiqué · Proclamation Eric Adams (PDF)',
-          galleryTitle: 'Supports & réalisations',
-          wsPoster: 'Planning · Skipper Lounge',
-          wsRoadbook: 'Roadbook · New York Vendée',
-          wsProc: 'Proclamation · Wind Support Day',
           takeawayTitle: "Ce que j'en retiens",
           takeawayParagraphs: [
             "Cette expérience m'a appris qu'un programme réussi tient à la cohérence entre événements, partenariats, communication et expérience client. Grâce à la taille humaine de la structure, j'ai pu intervenir sur toute la chaîne : de la stratégie et de la prospection à la communication, de la préparation d'un événement à l'accueil des invités.",
             "Cette polyvalence s'est exercée dans un environnement qui mêlait voile, art, culture, innovation et grands événements internationaux. J'y ai aussi appris à comprendre un public avant de lui parler et à adapter mon message à son univers.",
           ],
-          quote:
-            "« Louise est la meilleure stagiaire avec qui j'aie jamais travaillé. [...] Elle a apporté des idées originales, un jugement sûr et la volonté d'accomplir le travail concret nécessaire à leur réalisation. »",
+          quoteOpen: '« ',
+          quoteBold: "Louise est la meilleure stagiaire avec qui j'aie jamais travaillé.",
+          quoteRest:
+            " [...] Elle a apporté des idées originales, un jugement sûr et la volonté d'accomplir le travail concret nécessaire à leur réalisation. »",
           quoteAuthor: 'Allicette Torres',
           quoteRole: 'Ancienne responsable de stage, Wind Support NYC',
           prevLabel: 'La Croix · Bayard (2026)',
@@ -166,24 +252,33 @@ export function WindSupportPage({
         />
 
         {/* Hero Header */}
-        <header className="flex flex-col gap-4 border-b border-[#E5E2DC] pb-8">
-          <span className="font-mono text-xs text-[#8E5D6E] tracking-wide">
-            {t.kicker}
-          </span>
-          <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl font-medium tracking-tight text-[#141517] text-balance">
-            {t.roleTitle}
-            <a
-              href="https://windsupport.nyc"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline decoration-[#E5E2DC] underline-offset-4 hover:text-[#8E5D6E] hover:decoration-[#8E5D6E] transition-colors"
-            >
-              {t.companyName}
-            </a>
-          </h1>
-          <p className="font-serif italic text-xl text-[#5B5955]">
-            {t.subtitle}
-          </p>
+        <header className="flex flex-col sm:flex-row sm:items-center justify-between gap-6 border-b border-[#E5E2DC] pb-8">
+          <div className="flex flex-col gap-4 min-w-0">
+            <span className="font-mono text-xs text-[#8E5D6E] tracking-wide">
+              {t.kicker}
+            </span>
+            <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl font-medium tracking-tight text-[#141517] text-balance">
+              {t.roleTitle}
+              <a
+                href="https://windsupport.nyc"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline decoration-[#E5E2DC] underline-offset-4 hover:text-[#8E5D6E] hover:decoration-[#8E5D6E] transition-colors"
+              >
+                {t.companyName}
+              </a>
+            </h1>
+            <p className="font-serif italic text-xl text-[#5B5955]">
+              {t.subtitle}
+            </p>
+          </div>
+          <div className="h-14 w-32 rounded-2xl border border-[#E5E2DC] bg-white px-3 py-2 flex items-center justify-center shrink-0 self-start sm:self-center">
+            <img
+              src="/assets/logos/windsupport.png"
+              alt="Logo Wind Support NYC"
+              className="max-h-full max-w-full object-contain"
+            />
+          </div>
         </header>
 
         {/* L'entreprise */}
@@ -237,148 +332,78 @@ export function WindSupportPage({
           ))}
         </section>
 
-        {/* Mes missions */}
+        {/* Mes missions + documents liés */}
         <section className="space-y-5">
           <h2 className="font-serif text-2xl font-medium tracking-tight text-[#141517]">
             {t.missionsTitle}
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 items-stretch">
             {t.missions.map((m, idx) => (
               <article
                 key={m.title}
-                className={`rounded-2xl border border-[#E5E2DC] bg-white p-6 flex flex-col gap-2.5 ${
-                  idx === 2 ? 'md:col-span-2' : ''
+                className={`rounded-2xl border border-[#E5E2DC] bg-white p-6 flex flex-col justify-between gap-4 ${
+                  m.fullWidth ? 'md:col-span-2' : ''
                 }`}
               >
-                <span className="font-mono text-xs text-[#8E5D6E] tabular-nums">
-                  0{idx + 1}
-                </span>
-                <h3 className="font-serif text-lg font-medium tracking-tight text-[#141517]">
-                  {m.title}
-                </h3>
-                <p className="text-sm leading-relaxed text-[#2C2B28]">
-                  {m.body}
-                </p>
+                <div className="flex flex-col gap-2.5">
+                  <span className="font-mono text-xs text-[#8E5D6E] tabular-nums">
+                    0{idx + 1}
+                  </span>
+                  <h3 className="font-serif text-lg font-medium tracking-tight text-[#141517]">
+                    {m.title}
+                  </h3>
+                  <p className="text-sm leading-relaxed text-[#2C2B28]">
+                    {m.body}
+                  </p>
+                </div>
+
+                {m.media && m.media.length > 0 && (
+                  <div
+                    className={`grid gap-4 pt-1 ${
+                      m.media.length > 1 ? 'grid-cols-1 sm:grid-cols-2' : 'grid-cols-1'
+                    }`}
+                  >
+                    {m.media.map((item) => (
+                      <div
+                        key={item.caption}
+                        className="rounded-xl border border-[#E5E2DC] bg-[#FAF9F6] p-2.5 flex flex-col gap-2"
+                      >
+                        <PortfolioImage
+                          src={item.src}
+                          alt={item.alt}
+                          fallbackTitle={item.caption}
+                          className={`w-full h-72 sm:h-80 rounded-lg ${item.fitClass}`}
+                          onZoom={() =>
+                            onOpenLightbox({
+                              src: item.src,
+                              alt: item.alt,
+                              caption: item.caption,
+                              subtitle: item.subtitle,
+                            })
+                          }
+                        />
+                        <span className="text-xs font-medium text-[#2C2B28] px-1">
+                          {item.caption}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                )}
+
+                {m.hasProclamationPdf && (
+                  <div className="pt-1">
+                    <button
+                      type="button"
+                      onClick={onOpenProclamation}
+                      className="inline-flex items-center gap-2 rounded-lg border border-[#E5E2DC] bg-[#FAF9F6] px-4 py-2.5 text-xs font-medium text-[#141517] hover:border-[#8E5D6E] hover:text-[#8E5D6E] transition-colors cursor-pointer"
+                    >
+                      <FileText className="w-4 h-4 text-[#8E5D6E]" aria-hidden="true" />
+                      <span>{t.wsPdf}</span>
+                    </button>
+                  </div>
+                )}
               </article>
             ))}
-          </div>
-        </section>
-
-        {/* Galerie */}
-        <section className="space-y-5">
-          <h2 className="font-serif text-2xl font-medium tracking-tight text-[#141517]">
-            {t.galleryTitle}
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
-            <div className="rounded-2xl border border-[#E5E2DC] bg-white p-3 flex flex-col gap-2.5">
-              <PortfolioImage
-                src={IMAGES.wsNl1}
-                alt="Skipper Lounge Newsletter Page 1 — Wind Support NYC"
-                fallbackTitle="Skipper Lounge Newsletter · Page 1"
-                className="w-full h-80 sm:h-96 object-cover object-top rounded-xl"
-                onZoom={() =>
-                  onOpenLightbox({
-                    src: IMAGES.wsNl1,
-                    alt: 'Skipper Lounge Newsletter Page 1 — Wind Support NYC',
-                    caption: 'Skipper Lounge Newsletter · Page 1',
-                    subtitle: 'Wind Support · New York (2024)',
-                  })
-                }
-              />
-              <span className="text-sm font-medium text-[#2C2B28] px-1">
-                Skipper Lounge Newsletter · Page 1
-              </span>
-            </div>
-            <div className="rounded-2xl border border-[#E5E2DC] bg-white p-3 flex flex-col gap-2.5">
-              <PortfolioImage
-                src={IMAGES.wsNl2}
-                alt="Skipper Lounge Newsletter Page 2 — Wind Support NYC"
-                fallbackTitle="Skipper Lounge Newsletter · Page 2"
-                className="w-full h-80 sm:h-96 object-cover object-top rounded-xl"
-                onZoom={() =>
-                  onOpenLightbox({
-                    src: IMAGES.wsNl2,
-                    alt: 'Skipper Lounge Newsletter Page 2 — Wind Support NYC',
-                    caption: 'Skipper Lounge Newsletter · Page 2',
-                    subtitle: 'Wind Support · New York (2024)',
-                  })
-                }
-              />
-              <span className="text-sm font-medium text-[#2C2B28] px-1">
-                Skipper Lounge Newsletter · Page 2
-              </span>
-            </div>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
-            <div className="rounded-2xl border border-[#E5E2DC] bg-white p-3 flex flex-col gap-2.5">
-              <PortfolioImage
-                src={IMAGES.wsPoster}
-                alt="Affiche Planning du Skipper Lounge — Wind Support NYC"
-                fallbackTitle={t.wsPoster}
-                className="w-full h-72 sm:h-80 lg:h-96 object-cover object-top rounded-xl"
-                onZoom={() =>
-                  onOpenLightbox({
-                    src: IMAGES.wsPoster,
-                    alt: 'Affiche Planning du Skipper Lounge — Wind Support NYC',
-                    caption: t.wsPoster,
-                    subtitle: 'Wind Support · New York (2024)',
-                  })
-                }
-              />
-              <span className="text-sm font-medium text-[#2C2B28] px-1">
-                {t.wsPoster}
-              </span>
-            </div>
-            <div className="rounded-2xl border border-[#E5E2DC] bg-white p-3 flex flex-col gap-2.5">
-              <PortfolioImage
-                src={IMAGES.wsRoadbook}
-                alt="Roadbook Welcome to New York City — Wind Support & New York Vendée"
-                fallbackTitle={t.wsRoadbook}
-                className="w-full h-72 sm:h-80 lg:h-96 object-cover rounded-xl"
-                onZoom={() =>
-                  onOpenLightbox({
-                    src: IMAGES.wsRoadbook,
-                    alt: 'Roadbook Welcome to New York City — Wind Support & New York Vendée',
-                    caption: t.wsRoadbook,
-                    subtitle: 'Wind Support · New York (2024)',
-                  })
-                }
-              />
-              <span className="text-sm font-medium text-[#2C2B28] px-1">
-                {t.wsRoadbook}
-              </span>
-            </div>
-            <div className="rounded-2xl border border-[#E5E2DC] bg-white p-3 flex flex-col gap-2.5">
-              <PortfolioImage
-                src={IMAGES.wsProclamation}
-                alt="Proclamation officielle Wind Support NYC Day par le Maire Eric Adams"
-                fallbackTitle={t.wsProc}
-                className="w-full h-72 sm:h-80 lg:h-96 object-cover object-top rounded-xl"
-                onZoom={() =>
-                  onOpenLightbox({
-                    src: IMAGES.wsProclamation,
-                    alt: 'Proclamation officielle Wind Support NYC Day par le Maire Eric Adams',
-                    caption: t.wsProc,
-                    subtitle: 'City of New York · April 4, 2024',
-                  })
-                }
-              />
-              <span className="text-sm font-medium text-[#2C2B28] px-1">
-                {t.wsProc}
-              </span>
-            </div>
-          </div>
-
-          <div className="pt-1">
-            <button
-              type="button"
-              onClick={onOpenProclamation}
-              className="inline-flex items-center gap-2 rounded-lg border border-[#E5E2DC] bg-white px-4 py-2.5 text-xs font-medium text-[#141517] hover:border-[#8E5D6E] hover:text-[#8E5D6E] transition-colors cursor-pointer"
-            >
-              <FileText className="w-4 h-4 text-[#8E5D6E]" aria-hidden="true" />
-              <span>{t.wsPdf}</span>
-            </button>
           </div>
         </section>
 
@@ -396,7 +421,13 @@ export function WindSupportPage({
           </div>
 
           <blockquote className="lg:col-span-5 rounded-2xl border border-[#8E5D6E]/40 bg-white p-6 md:p-8 flex flex-col justify-between gap-6">
-            <p className="text-sm leading-relaxed text-[#2C2B28]">{t.quote}</p>
+            <p className="text-sm leading-relaxed text-[#2C2B28]">
+              {t.quoteOpen}
+              <strong className="font-semibold text-[#141517]">
+                {t.quoteBold}
+              </strong>
+              {t.quoteRest}
+            </p>
             <footer className="border-t border-[#E5E2DC] pt-4">
               <p className="font-serif text-lg font-medium tracking-tight text-[#141517]">
                 {t.quoteAuthor}

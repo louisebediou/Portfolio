@@ -38,10 +38,10 @@ function getInitialPage(): PageId {
 
 function getInitialLanguage(): Language {
   try {
-    const saved = localStorage.getItem('portfolio_lang');
-    return saved === 'en' ? 'en' : 'fr';
+    const saved = localStorage.getItem('portfolio_lang_v2');
+    return saved === 'fr' ? 'fr' : 'en';
   } catch {
-    return 'fr';
+    return 'en';
   }
 }
 
@@ -64,7 +64,7 @@ export default function App() {
     document.documentElement.lang = lang;
     document.title = PAGE_TITLES[activePage][lang];
     try {
-      localStorage.setItem('portfolio_lang', lang);
+      localStorage.setItem('portfolio_lang_v2', lang);
     } catch {
       // ignore storage errors
     }

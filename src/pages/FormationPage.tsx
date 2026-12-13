@@ -83,6 +83,9 @@ export function FormationPage({ lang, onNavigate }: FormationPageProps) {
   const linkClass =
     'underline decoration-[#E5E2DC] underline-offset-4 hover:text-[#8E5D6E] hover:decoration-[#8E5D6E] transition-colors';
 
+  const logoBoxClass =
+    'w-14 h-11 rounded-xl border border-[#E5E2DC] bg-white px-1.5 py-1.5 flex items-center justify-center shrink-0';
+
   return (
     <div className="flex-1 bg-[#FAF9F6] py-12 md:py-16">
       <div className="max-w-6xl mx-auto px-6 md:px-8 flex flex-col gap-10">
@@ -107,23 +110,32 @@ export function FormationPage({ lang, onNavigate }: FormationPageProps) {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           <article className="lg:col-span-8 h-full bg-white border border-[#E5E2DC] rounded-2xl p-6 flex flex-col gap-5">
-            <header className="flex items-baseline justify-between gap-4 border-b border-[#E5E2DC] pb-4">
-              <div>
-                <h2 className="font-serif text-xl font-medium tracking-tight text-[#141517]">
-                  <a
-                    href="https://www.efap.com/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className={linkClass}
-                  >
-                    {t.efapTitle}
-                  </a>
-                </h2>
-                <p className="text-xs sm:text-sm text-[#5B5955] mt-1">
-                  {t.efapSub}
-                </p>
+            <header className="flex items-start justify-between gap-4 border-b border-[#E5E2DC] pb-4">
+              <div className="flex items-start gap-3.5 min-w-0">
+                <div className={logoBoxClass}>
+                  <img
+                    src="/assets/logos/efap.svg"
+                    alt="Logo EFAP"
+                    className="max-h-full max-w-full object-contain"
+                  />
+                </div>
+                <div className="min-w-0">
+                  <h2 className="font-serif text-xl font-medium tracking-tight text-[#141517]">
+                    <a
+                      href="https://www.efap.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={linkClass}
+                    >
+                      {t.efapTitle}
+                    </a>
+                  </h2>
+                  <p className="text-xs sm:text-sm text-[#5B5955] mt-1">
+                    {t.efapSub}
+                  </p>
+                </div>
               </div>
-              <span className="font-mono text-xs text-[#8E5D6E] shrink-0 tabular-nums">
+              <span className="font-mono text-xs text-[#8E5D6E] shrink-0 tabular-nums pt-0.5">
                 2022 – 2027
               </span>
             </header>
@@ -135,119 +147,146 @@ export function FormationPage({ lang, onNavigate }: FormationPageProps) {
             </p>
 
             <div className="flex flex-col gap-4 pt-1">
-              <div className="bg-[#FAF9F6] border border-[#E5E2DC] rounded-xl p-4 flex flex-col gap-1.5">
-                <div className="flex flex-wrap items-baseline justify-between gap-4">
-                  <h3 className="font-serif text-base font-medium text-[#141517]">
-                    <a
-                      href="https://www.umh.es/contenido/Estudios/:tit_g_140_R1/datos_es.html"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className={linkClass}
-                    >
-                      {t.umhTitle}
-                    </a>
-                  </h3>
-                  <span className="font-mono text-xs text-[#8E5D6E] shrink-0">
-                    {t.umhLoc}
-                  </span>
+              <div className="bg-[#FAF9F6] border border-[#E5E2DC] rounded-xl p-4 flex items-start gap-3.5">
+                <div className={`${logoBoxClass} mt-0.5`}>
+                  <img
+                    src="/assets/logos/umh.png"
+                    alt="Logo Universidad Miguel Hernández"
+                    className="max-h-full max-w-full object-contain"
+                  />
                 </div>
-                <p className="text-sm text-[#5B5955] leading-relaxed">
-                  {lang === 'en' ? (
-                    <>
+                <div className="flex-1 min-w-0 flex flex-col gap-1.5">
+                  <div className="flex flex-wrap items-baseline justify-between gap-4">
+                    <h3 className="font-serif text-base font-medium text-[#141517]">
                       <a
                         href="https://www.umh.es/contenido/Estudios/:tit_g_140_R1/datos_es.html"
                         target="_blank"
                         rel="noopener noreferrer"
                         className={linkClass}
                       >
-                        100% Spanish track
+                        {t.umhTitle}
                       </a>
-                      {' · Database Management, Communication Theory, Social Anthropology, Crisis Communication.'}
-                    </>
-                  ) : (
-                    <>
-                      <a
-                        href="https://www.umh.es/contenido/Estudios/:tit_g_140_R1/datos_es.html"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className={linkClass}
-                      >
-                        {t.umhLinkLabel}
-                      </a>
-                      {t.umhDesc}
-                    </>
-                  )}
-                </p>
+                    </h3>
+                    <span className="font-mono text-xs text-[#8E5D6E] shrink-0">
+                      {t.umhLoc}
+                    </span>
+                  </div>
+                  <p className="text-sm text-[#5B5955] leading-relaxed">
+                    {lang === 'en' ? (
+                      <>
+                        <a
+                          href="https://www.umh.es/contenido/Estudios/:tit_g_140_R1/datos_es.html"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className={linkClass}
+                        >
+                          100% Spanish track
+                        </a>
+                        {' · Database Management, Communication Theory, Social Anthropology, Crisis Communication.'}
+                      </>
+                    ) : (
+                      <>
+                        <a
+                          href="https://www.umh.es/contenido/Estudios/:tit_g_140_R1/datos_es.html"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className={linkClass}
+                        >
+                          {t.umhLinkLabel}
+                        </a>
+                        {t.umhDesc}
+                      </>
+                    )}
+                  </p>
+                </div>
               </div>
 
-              <div className="bg-[#FAF9F6] border border-[#E5E2DC] rounded-xl p-4 flex flex-col gap-1.5">
-                <div className="flex flex-wrap items-baseline justify-between gap-4">
-                  <h3 className="font-serif text-base font-medium text-[#141517]">
-                    <a
-                      href="https://www.iulm.it/en/news-ed-eventi/news/bip-parolo-2024"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className={linkClass}
-                    >
-                      {t.iulmTitle}
-                    </a>
-                  </h3>
-                  <span className="font-mono text-xs text-[#8E5D6E] shrink-0">
-                    {t.iulmLoc}
-                  </span>
+              <div className="bg-[#FAF9F6] border border-[#E5E2DC] rounded-xl p-4 flex items-start gap-3.5">
+                <div className={`${logoBoxClass} mt-0.5`}>
+                  <img
+                    src="/assets/logos/iulm-favicon.png"
+                    alt="Logo Università IULM"
+                    className="max-h-full max-w-full object-contain"
+                  />
                 </div>
-                <p className="text-sm text-[#5B5955] leading-relaxed">
-                  {lang === 'en' ? (
-                    <>
+                <div className="flex-1 min-w-0 flex flex-col gap-1.5">
+                  <div className="flex flex-wrap items-baseline justify-between gap-4">
+                    <h3 className="font-serif text-base font-medium text-[#141517]">
                       <a
                         href="https://www.iulm.it/en/news-ed-eventi/news/bip-parolo-2024"
                         target="_blank"
                         rel="noopener noreferrer"
                         className={linkClass}
                       >
-                        Blended Intensive Program
+                        {t.iulmTitle}
                       </a>
-                      {' winner: developed a PR and communication strategy with Italian, British, and Dutch students for Italian brand Autentico.'}
-                    </>
-                  ) : (
-                    <>
-                      {t.iulmPrefix}
-                      <a
-                        href="https://www.iulm.it/en/news-ed-eventi/news/bip-parolo-2024"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className={linkClass}
-                      >
-                        {t.iulmLinkLabel}
-                      </a>
-                      {t.iulmDesc}
-                    </>
-                  )}
-                </p>
+                    </h3>
+                    <span className="font-mono text-xs text-[#8E5D6E] shrink-0">
+                      {t.iulmLoc}
+                    </span>
+                  </div>
+                  <p className="text-sm text-[#5B5955] leading-relaxed">
+                    {lang === 'en' ? (
+                      <>
+                        <a
+                          href="https://www.iulm.it/en/news-ed-eventi/news/bip-parolo-2024"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className={linkClass}
+                        >
+                          Blended Intensive Program
+                        </a>
+                        {' winner: developed a PR and communication strategy with Italian, British, and Dutch students for Italian brand Autentico.'}
+                      </>
+                    ) : (
+                      <>
+                        {t.iulmPrefix}
+                        <a
+                          href="https://www.iulm.it/en/news-ed-eventi/news/bip-parolo-2024"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className={linkClass}
+                        >
+                          {t.iulmLinkLabel}
+                        </a>
+                        {t.iulmDesc}
+                      </>
+                    )}
+                  </p>
+                </div>
               </div>
             </div>
           </article>
 
           <div className="lg:col-span-4 flex flex-col gap-6">
             <article className="flex-1 bg-white border border-[#E5E2DC] rounded-2xl p-6 flex flex-col gap-3">
-              <header className="flex items-baseline justify-between gap-4 border-b border-[#E5E2DC] pb-4">
-                <div>
-                  <h2 className="font-serif text-xl font-medium tracking-tight text-[#141517]">
-                    <a
-                      href="https://saintethereserambouillet.fr/lycee/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className={linkClass}
-                    >
-                      Lycée Sainte Thérèse
-                    </a>
-                  </h2>
-                  <p className="text-xs sm:text-sm text-[#5B5955] mt-1">
-                    Rambouillet, France
-                  </p>
+              <header className="flex items-start justify-between gap-3 border-b border-[#E5E2DC] pb-4">
+                <div className="flex items-start gap-3 min-w-0">
+                  <div className="w-12 h-11 rounded-xl border border-[#E5E2DC] bg-white p-1 flex items-center justify-center shrink-0">
+                    <img
+                      src="/assets/logos/saintetherese.png"
+                      alt="Logo Lycée Sainte Thérèse"
+                      className="max-h-full max-w-full object-contain"
+                    />
+                  </div>
+                  <div className="min-w-0">
+                    <h2 className="font-serif text-xl font-medium tracking-tight text-[#141517]">
+                      <a
+                        href="https://saintethereserambouillet.fr/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={linkClass}
+                      >
+                        Lycée Sainte Thérèse
+                      </a>
+                    </h2>
+                    <p className="text-xs sm:text-sm text-[#5B5955] mt-1">
+                      Rambouillet, France
+                    </p>
+                  </div>
                 </div>
-                <span className="font-mono text-xs text-[#8E5D6E] shrink-0 tabular-nums">
-                  2022
+                <span className="font-mono text-xs text-[#8E5D6E] shrink-0 tabular-nums pt-0.5">
+                  2016 – 2022
                 </span>
               </header>
               <p className="text-sm sm:text-base text-[#2C2B28] leading-relaxed">
@@ -260,23 +299,32 @@ export function FormationPage({ lang, onNavigate }: FormationPageProps) {
             </article>
 
             <article className="flex-1 bg-white border border-[#E5E2DC] rounded-2xl p-6 flex flex-col gap-3">
-              <header className="flex items-baseline justify-between gap-4 border-b border-[#E5E2DC] pb-4">
-                <div>
-                  <h2 className="font-serif text-xl font-medium tracking-tight text-[#141517]">
-                    <a
-                      href="https://lfiz.ch/en/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className={linkClass}
-                    >
-                      {t.lfizTitle}
-                    </a>
-                  </h2>
-                  <p className="text-xs sm:text-sm text-[#5B5955] mt-1">
-                    {t.lfizLoc}
-                  </p>
+              <header className="flex items-start justify-between gap-3 border-b border-[#E5E2DC] pb-4">
+                <div className="flex items-start gap-3 min-w-0">
+                  <div className="w-12 h-11 rounded-xl border border-[#E5E2DC] bg-white p-1.5 flex items-center justify-center shrink-0">
+                    <img
+                      src="/assets/logos/lfiz.webp"
+                      alt="Logo LFIZ"
+                      className="max-h-full max-w-full object-contain"
+                    />
+                  </div>
+                  <div className="min-w-0">
+                    <h2 className="font-serif text-xl font-medium tracking-tight text-[#141517]">
+                      <a
+                        href="https://lfiz.ch/en/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={linkClass}
+                      >
+                        {t.lfizTitle}
+                      </a>
+                    </h2>
+                    <p className="text-xs sm:text-sm text-[#5B5955] mt-1">
+                      {t.lfizLoc}
+                    </p>
+                  </div>
                 </div>
-                <span className="font-mono text-xs text-[#8E5D6E] shrink-0 tabular-nums">
+                <span className="font-mono text-xs text-[#8E5D6E] shrink-0 tabular-nums pt-0.5">
                   2012 – 2016
                 </span>
               </header>
@@ -290,9 +338,18 @@ export function FormationPage({ lang, onNavigate }: FormationPageProps) {
         {/* Certificats */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
           <div className="bg-[#F2F0EC] border border-[#E5E2DC] rounded-2xl p-6 flex items-start gap-4">
-            <Award className="w-6 h-6 text-[#8E5D6E] shrink-0 mt-0.5" aria-hidden="true" />
+            <div className="h-11 w-28 sm:w-32 rounded-xl border border-[#E5E2DC] bg-white px-2.5 py-1.5 flex items-center justify-center shrink-0 mt-0.5">
+              <img
+                src="/assets/logos/columbia.svg"
+                alt="Logo Columbia University"
+                className="max-h-full max-w-full object-contain"
+              />
+            </div>
             <div>
-              <p className="font-mono text-xs text-[#8E5D6E]">{t.cert1Date}</p>
+              <p className="font-mono text-xs text-[#8E5D6E] flex items-center gap-1.5">
+                <Award className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                <span>{t.cert1Date}</span>
+              </p>
               <h2 className="font-serif text-lg font-medium tracking-tight text-[#141517] mt-1">
                 <a
                   href="https://plus.columbia.edu/content/ai-business"
@@ -307,9 +364,18 @@ export function FormationPage({ lang, onNavigate }: FormationPageProps) {
           </div>
 
           <div className="bg-[#F2F0EC] border border-[#E5E2DC] rounded-2xl p-6 flex items-start gap-4">
-            <Award className="w-6 h-6 text-[#8E5D6E] shrink-0 mt-0.5" aria-hidden="true" />
+            <div className={`${logoBoxClass} mt-0.5`}>
+              <img
+                src="/assets/logos/lvmh-black.png"
+                alt="Logo LVMH"
+                className="max-h-full max-w-full object-contain"
+              />
+            </div>
             <div>
-              <p className="font-mono text-xs text-[#8E5D6E]">{t.cert2Date}</p>
+              <p className="font-mono text-xs text-[#8E5D6E] flex items-center gap-1.5">
+                <Award className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                <span>{t.cert2Date}</span>
+              </p>
               <h2 className="font-serif text-lg font-medium tracking-tight text-[#141517] mt-1">
                 <a
                   href="https://www.insidelvmh.com/certificate"
