@@ -1,0 +1,501 @@
+<!DOCTYPE html><html lang="fr" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Louise Bediou — Expériences &amp; Réalisations</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4c5f01a282a06b9c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'dusty-rose': '#E6D9C9',
+        'plum-ink': '#2C2428',
+        'light-primary': '#161013',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2C2428',
+        'light-on-primary-container': '#EDDFE4',
+        'light-secondary': '#736353',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EDE3D7',
+        'light-on-secondary-container': '#382E24',
+        'light-tertiary': '#10120C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#252720',
+        'light-on-tertiary-container': '#E3E3D8',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F2',
+        'light-on-background': '#1F1B14',
+        'light-surface': '#FFF8F2',
+        'light-surface-dim': '#E2D9CD',
+        'light-surface-bright': '#FFF8F2',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FCF2E6',
+        'light-surface-container': '#F6ECE1',
+        'light-surface-container-high': '#F0E7DB',
+        'light-surface-container-highest': '#EBE1D5',
+        'light-on-surface': '#1F1B14',
+        'light-surface-variant': '#EAE1D7',
+        'light-on-surface-variant': '#4C4548',
+        'light-outline': '#7E7368',
+        'light-outline-variant': '#D2C7BC',
+        'dark-primary': '#D1C3C8',
+        'dark-on-primary': '#372E32',
+        'dark-primary-container': '#2C2428',
+        'dark-on-primary-container': '#EDDFE4',
+        'dark-secondary': '#E7BCC0',
+        'dark-on-secondary': '#45292C',
+        'dark-secondary-container': '#5D3E42',
+        'dark-on-secondary-container': '#FFD9DD',
+        'dark-tertiary': '#C7C7BD',
+        'dark-on-tertiary': '#2F312A',
+        'dark-tertiary-container': '#252720',
+        'dark-on-tertiary-container': '#E3E3D8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#17130C',
+        'dark-on-background': '#EBE1D5',
+        'dark-surface': '#17130C',
+        'dark-surface-dim': '#17130C',
+        'dark-surface-bright': '#3E3830',
+        'dark-surface-container-lowest': '#110E07',
+        'dark-surface-container-low': '#1F1B14',
+        'dark-surface-container': '#231F18',
+        'dark-surface-container-high': '#2E2922',
+        'dark-surface-container-highest': '#39342C',
+        'dark-on-surface': '#EBE1D5',
+        'dark-surface-variant': '#4C4548',
+        'dark-on-surface-variant': '#CFC4C7',
+        'dark-outline': '#988E92',
+        'dark-outline-variant': '#4C4548',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400;1,600&amp;family=PT+Sans:wght@400;700&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-dusty-rose selection:text-light-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation (Identical shell, active: Expériences) -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 md:px-8 h-20 flex items-center justify-between gap-2 md:gap-4">
+        <a href="../portfolio-home/PortfolioHome.html" class="font-title text-title-lg tracking-widest uppercase text-light-primary shrink-0">
+          <span data-design-text-token="title-lg">LOUISE BEDIOU</span>
+        </a>
+
+        <nav aria-label="Navigation principale" class="hidden lg:flex items-center gap-6">
+          <a href="../portfolio-experiences/Experiences.html" aria-current="page" data-i18n="nav_exp" class="font-label text-label-lg uppercase tracking-wider text-light-primary border-b-2 border-light-primary pb-1">Expériences</a>
+          <a href="../portfolio-formation/Formation.html" data-i18n="nav_form" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Formation</a>
+          <a href="../portfolio-engagements/Engagements.html" data-i18n="nav_eng" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Engagements</a>
+          <a href="../portfolio-outils/Outils.html" data-i18n="nav_tools" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Outils</a>
+          <a href="../portfolio-recommandations/Recommandations.html" data-i18n="nav_rec" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Recommandations</a>
+        </nav>
+
+        <div class="flex items-center gap-1.5 sm:gap-3 shrink-0">
+          <div class="inline-flex rounded-sm border border-light-outline-variant overflow-hidden" role="group" aria-label="Langue">
+            <button type="button" id="lang-fr" onclick="setLanguage(&#39;fr&#39;)" class="px-2 sm:px-2.5 py-1.5 bg-light-primary text-light-on-primary font-label text-label-sm uppercase">FR</button>
+            <button type="button" id="lang-en" onclick="setLanguage(&#39;en&#39;)" class="px-2 sm:px-2.5 py-1.5 bg-light-surface text-light-on-surface font-label text-label-sm uppercase hover:bg-light-surface-container">EN</button>
+          </div>
+          <a href="../portfolio-contact/Contact.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center border border-light-primary text-light-primary bg-transparent px-2.5 sm:px-5 py-1.5 sm:py-2.5 rounded-sm uppercase tracking-wider hover:bg-light-surface-container transition-colors duration-state-change shrink-0">
+            <span data-design-text-token="label-lg" data-i18n="nav_contact" class="font-label text-label-lg">Me contacter</span>
+          </a>
+          <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu" class="lg:hidden inline-flex items-center justify-center p-2 border border-light-outline-variant rounded-sm text-light-primary hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+      <nav id="mobile-nav" aria-label="Menu mobile" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface px-6 py-4 flex-col gap-3">
+        <a href="../portfolio-home/PortfolioHome.html" data-i18n="nav_home" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant hover:text-light-primary">Accueil</a>
+        <a href="../portfolio-experiences/Experiences.html" aria-current="page" data-i18n="nav_exp" class="font-label text-label-lg uppercase tracking-wider text-light-primary">Expériences</a>
+        <a href="../portfolio-formation/Formation.html" data-i18n="nav_form" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant hover:text-light-primary">Formation</a>
+        <a href="../portfolio-engagements/Engagements.html" data-i18n="nav_eng" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant hover:text-light-primary">Engagements</a>
+        <a href="../portfolio-outils/Outils.html" data-i18n="nav_tools" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant hover:text-light-primary">Outils</a>
+        <a href="../portfolio-recommandations/Recommandations.html" data-i18n="nav_rec" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant hover:text-light-primary">Recommandations</a>
+        <a href="../portfolio-contact/Contact.html" data-i18n="nav_contact_nav" class="font-label text-label-lg uppercase tracking-wider text-light-on-surface-variant hover:text-light-primary">Contact &amp; CV</a>
+      </nav>
+    </header>
+
+    <main class="flex-1 bg-light-surface-container-low text-light-on-surface py-16">
+      <div class="max-w-7xl mx-auto px-6 md:px-8 flex flex-col gap-12">
+
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-light-outline-variant pb-6">
+          <div>
+            <span data-design-text-token="label-sm" data-i18n="ch" class="font-label text-label-sm uppercase text-light-secondary">Chapitre 01</span>
+            <h1 data-design-text-token="display-lg" data-i18n="page_title" class="font-display text-display-lg-mobile md:text-display-lg uppercase tracking-wide text-light-primary mt-1">
+              Expériences &amp; Réalisations
+            </h1>
+            <p data-design-text-token="body-md" data-i18n="page_sub" class="font-body text-body-md text-light-on-surface-variant mt-2">
+              Campagnes 360°, événementiel transatlantique et communication institutionnelle.
+            </p>
+          </div>
+
+          <div role="tablist" aria-label="Filtrer les expériences" class="flex flex-wrap items-center gap-2">
+            <button type="button" role="tab" aria-selected="true" data-filter="all" onclick="filterExperiences(&#39;all&#39;, this)" data-i18n="tab_all" class="exp-tab px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg uppercase transition-colors duration-state-change">Toutes</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="crm" onclick="filterExperiences(&#39;crm&#39;, this)" data-i18n="tab_crm" class="exp-tab px-4 py-2 rounded-full border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary font-label text-label-lg uppercase transition-colors duration-state-change">Marketing &amp; CRM</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="event" onclick="filterExperiences(&#39;event&#39;, this)" data-i18n="tab_event" class="exp-tab px-4 py-2 rounded-full border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary font-label text-label-lg uppercase transition-colors duration-state-change">Événementiel</button>
+          </div>
+        </div>
+
+        <!-- Experience 01: La Croix · Groupe Bayard -->
+        <article class="exp-item grid grid-cols-1 lg:grid-cols-12 gap-8 pb-12 border-b border-light-outline-variant" data-category="crm">
+          <div class="lg:col-span-5 flex flex-col gap-4">
+            <div class="flex items-center gap-3">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">01 /</span>
+              <span data-design-text-token="label-sm" data-i18n="exp1_date" class="font-label text-label-sm uppercase text-light-on-surface-variant">Jan – Juin 2026 · Paris</span>
+            </div>
+            <h2 data-design-text-token="headline-md" data-i18n="exp1_title" class="font-headline text-headline-md text-light-primary">
+              Stagiaire assistante marketing — La Croix · Groupe Bayard
+            </h2>
+            <p data-design-text-token="body-md" data-i18n="exp1_desc" class="font-body text-body-md text-light-on-surface-variant">
+              Pilotage de campagnes marketing 360° d’acquisition et de fidélisation, optimisation data-driven des offres et coordination e-commerce au sein de la Direction Marketing Client.
+            </p>
+            <ul class="space-y-2 text-body-sm text-light-on-surface-variant list-disc pl-5">
+              <li data-i18n="exp1_b1"><strong>Campagnes 360° :</strong> emailings à 170K+ destinataires, print, partenariats, pop-ins, bannières web et réseaux sociaux ; rédaction de 60+ briefs graphistes.</li>
+              <li data-i18n="exp1_b2"><strong>Data-driven marketing :</strong> ciblage prospects, abonnés et churners ; A/B tests sur offres, prix et messages ; optimisation des landing pages et paywalls.</li>
+              <li data-i18n="exp1_b3"><strong>E-commerce :</strong> argumentaires de vente, fiches produits, plannings publicitaires et liens de redirection.</li>
+              <li data-i18n="exp1_b4"><strong>Coordination :</strong> animation des réunions mensuelles avec les équipes commerciales et expérience client.</li>
+            </ul>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">
+              Mailrose · Adobe Campaign · Tableau · Poool · Sylius · Qualifio · Marfeel · Bitly · GitLab · Cue
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-3 items-stretch">
+            <div class="bg-light-surface-container-lowest rounded-md overflow-hidden border border-light-outline-variant p-1.5 flex flex-col gap-1">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCy_xw_jDr0dqqT4LHTmdrbA-Pigrkx80jwMFHMqAjAtaJagtG843xf6cbvFRaEFdoodlu8H-j3CM6YA_yrO2azllZIaaxwQwqWvOnR7oztMhribhnud1aKPFgMtGqMzanSu72F-J4IZcQr5zaBF8dLPuSyB_2WrtI9mSst3kIsO---Ukx76ijhuMxSr56tVCorNrjlS52ypxweYsh7TqLj6QwQMm7EqEckT63DZqVz0ziAJcD1CjSP8w" alt="Landing page d&#39;abonnement La Croix optimisée" class="w-full h-36 object-cover rounded-sm" data-stitch-original-src="59d92a5be0adae2c===../../uploads/landing-page-la-croix-bbd343.png">
+              <span data-i18n="img1" class="font-label text-label-sm text-light-on-surface px-1">Landing Page Abonnement</span>
+            </div>
+            <div class="bg-light-surface-container-lowest rounded-md overflow-hidden border border-light-outline-variant p-1.5 flex flex-col gap-1">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA9K_gHuRsfTr62PtsZb-iqmtkJu46Q4AUlob2-dUyTQuLRv-BxvfDmon6y8jOg1B0qsil01_hj-6fzduYxvWeuOPFIe6aog0rsEX90We9_mvCUqBimbjt89RgLNOePiYR82qxKtXngMTIdm5fm9Hnx7TSPAw1ZGWd1hlhfEllBwvhqBwnPPKZ__ecXBtByOF8sA9j2VdPI1sGY3HqfaWkn-4SzBUTC34LjcXNhewBqSqBfiqawbBT-LQ" alt="Suivi des 60+ briefs graphistes sur GitLab" class="w-full h-36 object-cover rounded-sm" data-stitch-original-src="5ad3b518a8eb5aeb===../../uploads/nombre-briefs-c008e2.png">
+              <span data-i18n="img2" class="font-label text-label-sm text-light-on-surface px-1">60+ briefs graphiste</span>
+            </div>
+            <div class="bg-light-surface-container-lowest rounded-md overflow-hidden border border-light-outline-variant p-1.5 flex flex-col gap-1">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBFmiPN9iIqGKTNAlGPUUv0P9o3jlmy8VxkLoKs5upRlrDW8F2dDD1dBL9f1SKW29_kQ5BwX2z4jUR1ARgxNL60dNvXXygSYtz2UwaS2876vTS2pr_lrLbse1Qh5NeussbyygkvHJunzHmv4HWDdAndKrN-PIawlWf-CSz8Ez_uZvxxJtiWA79WBJFqLgZQPNS9iXA1zh_YqQLHW-X2CfGvN7t9QcXbZ6YaPfWQfCQ0R61TyuFLZADqew" alt="Performances et taux d&#39;ouverture emailing La Croix" class="w-full h-36 object-cover rounded-sm" data-stitch-original-src="98e3e55b2630e8b4===../../uploads/nombre-ouv-email-c4e8a0.png">
+              <span data-i18n="img3" class="font-label text-label-sm text-light-on-surface px-1">KPIs Ouverture Emailing</span>
+            </div>
+            <div class="bg-light-surface-container-lowest rounded-md overflow-hidden border border-light-outline-variant p-1.5 flex flex-col gap-1">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBR5pFw9TMz_69vYSwXpWeMNKh08YbbkE4aXf8mcBOxiaBSEhcto7Z232t5UpFuvcQExbGwj9A4PsPC95OfUZg9IobKNs9EZyy9ewNHounbxSf9gtfGt95yUQKv1EG4mEBGqzVqNOvwfeRXs3IjTYaxsUzscu8dRSE2kkOTjGo5-jm7kDfTFrK5jRbAFfsEm4cNF2z_cByaMNUqfegykgE_Ci590ZOeHJD9s9XrGpt5uVlAkUyfj8HflA" alt="Campagnes 360° bi-mensuelles — Offre bundle La Croix L&#39;Hebdo + Notre Temps Jeux" class="w-full h-36 object-cover rounded-sm" data-stitch-original-src="74e8e59cd30a7f1c===../../uploads/1080x1080-c1-fil-rouge-juin-2026-cfa99d.png">
+              <span data-i18n="img_bundle" class="font-label text-label-sm text-light-on-surface px-1">Campagnes 360° bi-mensuelles · Offre bundle La Croix L&#39;Hebdo + Notre Temps Jeux</span>
+            </div>
+            <div class="bg-light-surface-container-lowest rounded-md overflow-hidden border border-light-outline-variant p-1.5 flex flex-col gap-1">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDkmUTANnwx0qMRvWMwgy9BCfxSNFzxiOO0Yhx3CDhHxEfX78k6ficH8hoTeohfpYZSwfTVuyCVKpTS6LOmOk9siZdI_sK1SGmYUCVUXY87YeefHzax9213CIPgglI4ntdTX9_yqAo0vmfRyXMyYXuFVb6YrWDn9Yc6I61o57j8MhVqXVoJ3S5wM-jSvniSqC_G75FT3rbDWfP00O4xfwC0OzF0ZEt-lpbDpmMEL4cdmOepaT6X-LWpbg" alt="Visuel Offre numérique Primo La Croix" class="w-full h-36 object-cover rounded-sm" data-stitch-original-src="c7a90b00c3adc258===../../uploads/screen-shot-2026-12-07-at-16-16-59-1a049c.png">
+              <span data-i18n="img_primo" class="font-label text-label-sm text-light-on-surface px-1">Offre numérique « primo »</span>
+            </div>
+            <div class="bg-light-surface-container-lowest rounded-md overflow-hidden border border-light-outline-variant p-1.5 flex flex-col gap-1">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAyWGq11oE8LpzOfLwU0m7HGtgMtfBWkT1iwvdUGByTW3V61MxdQBb3AGUKwvJKqzep8hW2dxv-18uFqcNhQw29PN015A-pOFXTPffvHMooBxEKmDXIAV6mH8g_CWk_yOaGDWMvxZ5Hq33eN_19FsmIqpTGqgNwi_T2LJB1AXJbfCBYYIrlt9y6Cq1nn3lFSxNGsubzfLZVQiMbu3mSLOHNTib3pLLlQ8NsGkQ3dM7eVpozBTN5Pvyb" alt="Visuel Offre numérique Essentielle La Croix" class="w-full h-36 object-cover rounded-sm" data-stitch-original-src="d88ffe23f4308d16===../../uploads/1080x1080-rs-fixe-essentiel-6-45-_mois-j-756d27.jpg">
+              <span data-i18n="img_essentiel" class="font-label text-label-sm text-light-on-surface px-1">Offre numérique « essentielle »</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Experience 02: Wind Support · New York -->
+        <article class="exp-item grid grid-cols-1 lg:grid-cols-12 gap-8 pb-12 border-b border-light-outline-variant" data-category="event">
+          <div class="lg:col-span-5 flex flex-col gap-4">
+            <div class="flex items-center gap-3">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">02 /</span>
+              <span data-design-text-token="label-sm" data-i18n="exp2_date" class="font-label text-label-sm uppercase text-light-on-surface-variant">Jan – Avr 2024 · New York</span>
+            </div>
+            <h2 data-design-text-token="headline-md" data-i18n="exp2_title" class="font-headline text-headline-md text-light-primary">
+              Stagiaire assistante marketing et événementiel — Wind Support
+            </h2>
+            <p data-design-text-token="body-md" data-i18n="exp2_desc" class="font-body text-body-md text-light-on-surface-variant">
+              Organisation de courses nautiques transatlantiques, prospection B2B et communication digitale au Skipper Lounge (South Street Seaport) dans un contexte franco-américain.
+            </p>
+            <ul class="space-y-2 text-body-sm text-light-on-surface-variant list-disc pl-5">
+              <li data-i18n="exp2_b1"><strong>Événementiel :</strong> organisation et promotion de l’accueil de deux courses nautiques transatlantiques (Transat CIC &amp; New York Vendée) et inauguration du Skipper Lounge.</li>
+              <li data-i18n="exp2_b2"><strong>Relations presse &amp; institutionnelles :</strong> rédaction du communiqué pour la Commendation du Maire de New York Eric Adams proclamant le « Wind Support Day » (4 avril 2024).</li>
+              <li data-i18n="exp2_b3"><strong>Digital :</strong> gestion des réseaux sociaux, du site WordPress et diffusion de la Skipper Lounge Newsletter.</li>
+            </ul>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">
+              Nimble · Canva · WordPress · Brevo · LinkedIn · Instagram · X
+            </p>
+            <div>
+              <a href="../../uploads/commendation-from-the-mayor-eric-adams-o-17f68a.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 border border-light-outline-variant bg-light-surface-container-lowest text-light-primary px-4 py-2 rounded-sm font-label text-label-sm uppercase hover:border-light-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">description</span>
+                <span data-i18n="ws_pdf">Communiqué · Proclamation Eric Adams (PDF)</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-3">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 items-stretch">
+              <div class="bg-light-surface-container-lowest rounded-md overflow-hidden border border-light-outline-variant p-2 flex flex-col gap-1.5">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9El62DhHU8Zx0HYy8yZq1ibaTeMFZeCyjQiDFN3jFlarNgX7fpvEZu1fZjqknrfcOp8VeGlFOvnslJQ8sd93LiBoduLs8N-89OIfXNVGIFtESfunaKYlxfP4WDgvaKo_jsZy1TVOTIHguXKOKDbgHJBVNgUPVY5dAGKd5HDks1qTJGIRgaCjsxDfDmnDb19FzrXMj72buZ_QJWQTAFjA0XXHzOVXKaLRZwgFxWzPN4lxfz1-YqhlxzA" alt="Skipper Lounge Newsletter Page 1 — Wind Support NYC" class="w-full h-56 object-cover object-top rounded-sm" data-stitch-original-src="711f29195ed7c55a===../../uploads/nl-ws-1-eb7507.png">
+                <span class="font-label text-label-sm text-light-on-surface px-1">Skipper Lounge Newsletter · Page 1</span>
+              </div>
+              <div class="bg-light-surface-container-lowest rounded-md overflow-hidden border border-light-outline-variant p-2 flex flex-col gap-1.5">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_avPUOt9ziK_5zoMezworUcFCoMeCywRrW8pByf8w5JLzA4KFoj-uRA2xFrM0jGzhCDxZ2QeSt6PEQhAMPYBMQKy6S8hS-ISK2wYHGnLGEPzzualzvbUMaKVAKJEtUmJSm1oEDszW78_uDcwUBRxPD17BeqKwyU_jjT8upC2GEfJJ71jKYVWfARkx6RSkus_b9L5mThJvfdvyS9aWifX9kwnHWhNG-MSwtZtMCxEjMMMRrIu2IYnP" alt="Skipper Lounge Newsletter Page 2 — Wind Support NYC" class="w-full h-56 object-cover object-top rounded-sm" data-stitch-original-src="cbaf3d861a340192===../../uploads/nl-ws-2-0b14d0.png">
+                <span class="font-label text-label-sm text-light-on-surface px-1">Skipper Lounge Newsletter · Page 2</span>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 items-stretch">
+              <div class="bg-light-surface-container-lowest rounded-md overflow-hidden border border-light-outline-variant p-1.5 flex flex-col gap-1">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBrK5RDAYq16lEBqZUiQXDSUF83NIz9u9f3H9mI_x6nrI1y7277pVup6fGMxSoRcQY6AANI-sb78UnQUt1PfDQ_GAVLPlqfPm3v0qHXlmQ97D_4VrT7gwSVQeinVingiSuxwO6KYDrts9xOdVZS-DPwaFAnGpEmBXkDf5Ow8R1hAKCimYhm7Z6Ww7gxItLUMkeNWGGxJWa3VkKWdoeXLiEeBDhQKNx5w8xYjBnrMF2ymDB2X-6FV2xtEg" alt="Affiche Planning du Skipper Lounge — Wind Support NYC" class="w-full h-44 object-cover object-top rounded-sm" data-stitch-original-src="677e89b3caf2ddd5===../../uploads/poster-planning-skipper-lounge-6-1448x20-d2bc00.png">
+                <span data-i18n="ws_poster" class="font-label text-label-sm text-light-on-surface px-1">Planning · Skipper Lounge</span>
+              </div>
+              <div class="bg-light-surface-container-lowest rounded-md overflow-hidden border border-light-outline-variant p-1.5 flex flex-col gap-1">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA9hYm9rjIWHGTNXQdpbHWGK6cPBES-ZOtWgM0csmCbmkHLSHVXFJiYOxIx4tS9LZJv6MdP1q4MPu41Djhcx37jtPKtwEL7fqciLTrmq_nhDkDMvkHz2kfvNLeA2IKiCKiI33cRdn4brKXsQPcf9M1K37_QqUpNSrqIGqpZxu3mjHPKxWBwEDpzhu3zgeIJOg_U3_L0XzOI-7-YztLU1k7pbiJ7JpW09xjSHYGSsMTocVVXXzhpFXrpEw" alt="Roadbook Welcome to New York City — Wind Support &amp; New York Vendée" class="w-full h-44 object-cover rounded-sm" data-stitch-original-src="b4db8bab8bee2897===../../uploads/roadbook-ade671.png">
+                <span data-i18n="ws_roadbook" class="font-label text-label-sm text-light-on-surface px-1">Roadbook · New York Vendée</span>
+              </div>
+              <div class="bg-light-surface-container-lowest rounded-md overflow-hidden border border-light-outline-variant p-1.5 flex flex-col gap-1">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_bnhQEdVnwq0ETSkf362HSi7fGV4lMSsk2S3p14l29mNdsBKXxej5Ohnn_EP6oYX1IC38VJdjBV_4xur2InKPqLW8VV1BwUajZQ9dJ03hq-fi0dtKszWcAgdaGuaz4RUgyVrh8-6vgFD0j3TVKkxhkV9HhIaT6q_hl1T-Ko2exzDeuQugf1iNPl8UCaWQ1kPgyGrEsENpR-zV3rtF8PV34XgPeTH4uN36wnzX0MqDhi4OfL1JlmIToA" alt="Proclamation officielle Wind Support NYC Day par le Maire Eric Adams" class="w-full h-44 object-cover object-top rounded-sm" data-stitch-original-src="2d450a78aaa3dfb4===../../uploads/img_0928-3-1425x2048-1-eec6c7.jpg">
+                <span data-i18n="ws_proc" class="font-label text-label-sm text-light-on-surface px-1">Proclamation · Wind Support Day</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Experience 03: Fondation pour la Mémoire de la Shoah -->
+        <article class="exp-item grid grid-cols-1 lg:grid-cols-12 gap-8" data-category="crm">
+          <div class="lg:col-span-5 flex flex-col gap-4">
+            <div class="flex items-center gap-3">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">03 /</span>
+              <span data-design-text-token="label-sm" data-i18n="exp3_date" class="font-label text-label-sm uppercase text-light-on-surface-variant">Avr – Juin 2023 · Paris</span>
+            </div>
+            <h2 data-design-text-token="headline-md" data-i18n="exp3_title" class="font-headline text-headline-md text-light-primary">
+              Stagiaire assistante communication — Fondation pour la Mémoire de la Shoah
+            </h2>
+            <p data-design-text-token="body-md" data-i18n="exp3_desc" class="font-body text-body-md text-light-on-surface-variant">
+              Déploiement d’un nouveau CRM, communication institutionnelle et contribution au rapport d’activité annuel d’une fondation reconnue d’utilité publique.
+            </p>
+            <ul class="space-y-2 text-body-sm text-light-on-surface-variant list-disc pl-5">
+              <li data-i18n="exp3_b1"><strong>CRM :</strong> création et structuration d’un nouveau système de gestion de la relation client sur la plateforme Ohme.</li>
+              <li data-i18n="exp3_b2"><strong>Communication :</strong> actions internes et externes autour de l’histoire de la Shoah et du devoir de mémoire.</li>
+              <li data-i18n="exp3_b3"><strong>Éditorial :</strong> participation à la rédaction du rapport d’activité présentant les 374 projets soutenus par la fondation.</li>
+            </ul>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">
+              CRM Ohme · Brevo · Excel · Communication institutionnelle
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4 items-stretch">
+            <div class="bg-light-surface-container-lowest rounded-md overflow-hidden border border-light-outline-variant p-2 flex flex-col gap-1.5">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhtYpS6NSILLwvVXOlkbHecnzLNjtaphBtCVDTJozGwa0lNNvUHciC8o-Vv73naKjkfvcd5TJukHpoXmnmQoPkTjhKBffTsyTCF0oAcciceufQb_rtzeVInd7JR4aAxoWk03JfPjfTyHIiyHOMNlwdPYBRFLGszeDyU2HjWJVWivSHq7CydYiMGv3U4cVAtpbGbMjXm7WASrl_yeFJh7gAFT9LKktMU03h0Zdz2QaRc7R0oX6sMl_kTw" alt="Première de couverture du Rapport d&#39;activité Fondation pour la Mémoire de la Shoah" class="w-full h-64 object-cover object-top rounded-sm" data-stitch-original-src="11e5d620bd0484fe===../../uploads/1e-re-de-couv-ra-a17e46.png">
+              <span data-i18n="img4" class="font-label text-label-sm text-light-on-surface px-1">Rapport d&#39;activité · 1ère de couverture</span>
+            </div>
+            <div class="bg-light-surface-container-lowest rounded-md overflow-hidden border border-light-outline-variant p-2 flex flex-col gap-1.5">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBqLt4AhbsIQPTaIrt2RGC0wzopmwORtu9HfUtiZeC9Em9Q53VgtMVL9PDzj8MX8_ggCP_W6I9qQuJ_Pnr6kp4emoZWe9hDg0DfSTT5lewF4VIwgrY013xSpZkQ4EIAp_-TWwSb_lcfqCArLLr1ddwonydj-BIMj7Ezo7I_nRGQ89uJQjd6os95ln--TElKafO63Tteu53Rs8EFsdvBAZqlJkoaqedifjrzUgPVlcxdrlS6GdxZ10Dz" alt="Quatrième de couverture du Rapport d&#39;activité" class="w-full h-64 object-cover object-top rounded-sm" data-stitch-original-src="37452d1daa8eeed7===../../uploads/full-4e-me-de-couv-9d6c3b.png">
+              <span data-i18n="img5" class="font-label text-label-sm text-light-on-surface px-1">Rapport d&#39;activité · 4ème de couverture</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </main>
+
+    <!-- CONTACT & CV FOOTER -->
+    <footer class="bg-light-surface-container text-light-on-surface border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 md:px-8 py-14 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+        <div class="md:col-span-7 flex flex-col gap-3">
+          <h2 data-design-text-token="headline-lg" data-i18n="footer_title" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary uppercase">
+            Contact &amp; Curriculum Vitae
+          </h2>
+          <p data-design-text-token="body-md" data-i18n="footer_sub" class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+            Disponible à partir d’avril 2027 en marketing produit, marketing stratégique ou communication internationale.
+          </p>
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="../../uploads/cv_louisebediou_5a-officiel-3c3dde.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-light-primary text-light-on-primary px-5 py-2.5 rounded-sm font-label text-label-lg uppercase hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+              <span data-i18n="footer_cv">Consulter le CV (PDF)</span>
+            </a>
+            <a href="https://www.linkedin.com/in/louise-bediou" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 border border-light-primary text-light-primary px-5 py-2.5 rounded-sm font-label text-label-lg uppercase hover:bg-light-surface-container-high transition-colors duration-state-change">
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="md:col-span-5 flex flex-col gap-2 text-body-md text-light-on-surface-variant">
+          <a href="mailto:louise.bediou@efap.com" class="hover:text-light-primary transition-colors">louise.bediou@efap.com</a>
+          <a href="tel:+33771784845" class="hover:text-light-primary transition-colors tabular-nums">+33 7 71 78 48 45</a>
+          <span>75015 Paris, France</span>
+          <span class="text-body-sm text-light-on-surface-variant pt-4">© 2026 Louise Bediou · EFAP Paris</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function toggleMobileMenu() {
+      const nav = document.getElementById('mobile-nav');
+      const btn = document.getElementById('mobile-menu-btn');
+      const isHidden = nav.classList.toggle('hidden');
+      nav.classList.toggle('flex', !isHidden);
+      btn.setAttribute('aria-expanded', String(!isHidden));
+    }
+
+    function filterExperiences(category, btn) {
+      document.querySelectorAll('.exp-tab').forEach(t => {
+        t.setAttribute('aria-selected', 'false');
+        t.classList.remove('bg-light-primary', 'text-light-on-primary');
+        t.classList.add('border', 'border-light-outline-variant', 'text-light-on-surface-variant');
+      });
+      btn.setAttribute('aria-selected', 'true');
+      btn.classList.add('bg-light-primary', 'text-light-on-primary');
+      btn.classList.remove('border', 'border-light-outline-variant', 'text-light-on-surface-variant');
+
+      document.querySelectorAll('.exp-item').forEach(item => {
+        if (category === 'all' || item.dataset.category === category) {
+          item.classList.remove('hidden');
+        } else {
+          item.classList.add('hidden');
+        }
+      });
+    }
+
+    const EN = {
+      nav_home: "Home",
+      nav_exp: "Experiences",
+      nav_form: "Education",
+      nav_eng: "Leadership",
+      nav_tools: "Tools",
+      nav_rec: "Recommendations",
+      nav_contact: "Contact me",
+      nav_contact_nav: "Contact &amp; Resume",
+      ch: "Chapter 01",
+      page_title: "Experiences &amp; Work",
+      page_sub: "360° campaigns, transatlantic events, and institutional communications.",
+      tab_all: "All",
+      tab_crm: "Marketing &amp; CRM",
+      tab_event: "Events",
+      exp1_date: "Jan – Jun 2026 · Paris",
+      exp1_title: "Marketing Assistant Intern — La Croix · Bayard Group",
+      exp1_desc: "Led 360° acquisition and retention marketing campaigns, data-driven offer optimization, and e-commerce coordination within the Customer Marketing Department.",
+      exp1_b1: "<strong>360° Campaigns:</strong> email campaigns to 170K+ recipients, print, partnerships, pop-ins, web banners, and social media; wrote 60+ design briefs.",
+      exp1_b2: "<strong>Data-driven marketing:</strong> targeting prospects, subscribers, and churners; A/B testing on offers, pricing, and messaging; landing page and paywall optimization.",
+      exp1_b3: "<strong>E-commerce:</strong> sales pitches, product pages, advertising schedules, and redirect links.",
+      exp1_b4: "<strong>Coordination:</strong> led monthly meetings with sales and customer experience teams.",
+      img1: "Subscription Landing Page",
+      img2: "60+ Design Briefs",
+      img3: "Email Open Rate KPIs",
+      img_bundle: "Bi-monthly 360° campaigns · La Croix L'Hebdo + Notre Temps Jeux bundle",
+      img_primo: "Digital offer « primo »",
+      img_essentiel: "Digital offer « essentielle »",
+      exp2_date: "Jan – Apr 2024 · New York",
+      exp2_title: "Marketing &amp; Events Assistant Intern — Wind Support",
+      exp2_desc: "Organized transatlantic sailing races, B2B outreach, and digital communications at the Skipper Lounge (South Street Seaport) in a Franco-American setting.",
+      exp2_b1: "<strong>Events:</strong> organized and promoted the arrival of two transatlantic sailing races (Transat CIC &amp; New York Vendée) and inaugurated the Skipper Lounge.",
+      exp2_b2: "<strong>Press &amp; Institutional Relations:</strong> drafted the press release for NYC Mayor Eric Adams' Commendation proclaiming « Wind Support Day » (April 4, 2024).",
+      exp2_b3: "<strong>Digital:</strong> managed social media, WordPress website, and the Skipper Lounge Newsletter.",
+      ws_pdf: "Press Release · Mayor Eric Adams Commendation (PDF)",
+      ws_poster: "Schedule · Skipper Lounge",
+      ws_roadbook: "Roadbook · New York Vendée",
+      ws_proc: "Proclamation · Wind Support Day",
+      exp3_date: "Apr – Jun 2023 · Paris",
+      exp3_title: "Communications Assistant Intern — Foundation for the Memory of the Shoah",
+      exp3_desc: "Deployed a new CRM, managed institutional communications, and contributed to the annual activity report of a recognized public-interest foundation.",
+      exp3_b1: "<strong>CRM:</strong> created and structured a new customer relationship management system on the Ohme platform.",
+      exp3_b2: "<strong>Communications:</strong> internal and external initiatives around Holocaust history and remembrance.",
+      exp3_b3: "<strong>Editorial:</strong> contributed to drafting the annual activity report showcasing the 374 projects supported by the foundation.",
+      img4: "Activity Report · Front Cover",
+      img5: "Activity Report · Back Cover",
+      footer_title: "Contact &amp; Resume",
+      footer_sub: "Available from April 2027 in product marketing, strategic marketing, or international communications.",
+      footer_cv: "View Resume (PDF)"
+    };
+    const TITLE_FR = "Louise Bediou — Expériences & Réalisations";
+    const TITLE_EN = "Louise Bediou — Experiences & Work";
+
+    function setLanguage(lang) {
+      localStorage.setItem('portfolio_lang', lang);
+      document.documentElement.lang = lang;
+      document.title = lang === 'en' ? TITLE_EN : TITLE_FR;
+      const frBtn = document.getElementById('lang-fr');
+      const enBtn = document.getElementById('lang-en');
+      if (lang === 'en') {
+        enBtn.classList.add('bg-light-primary', 'text-light-on-primary');
+        enBtn.classList.remove('bg-light-surface', 'text-light-on-surface');
+        frBtn.classList.remove('bg-light-primary', 'text-light-on-primary');
+        frBtn.classList.add('bg-light-surface', 'text-light-on-surface');
+      } else {
+        frBtn.classList.add('bg-light-primary', 'text-light-on-primary');
+        frBtn.classList.remove('bg-light-surface', 'text-light-on-surface');
+        enBtn.classList.remove('bg-light-primary', 'text-light-on-primary');
+        enBtn.classList.add('bg-light-surface', 'text-light-on-surface');
+      }
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.dataset.i18n;
+        if (!el.dataset.fr) el.dataset.fr = el.innerHTML;
+        el.innerHTML = lang === 'en' && EN[key] ? EN[key] : el.dataset.fr;
+      });
+    }
+    document.addEventListener('DOMContentLoaded', () => {
+      setLanguage(localStorage.getItem('portfolio_lang') || 'fr');
+    });
+  </script>
+
+
+</body></html>

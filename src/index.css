@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #FAF9F6;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F2F0EC;
+  --color-border: #E5E2DC;
+  --color-border-strong: #D4D0C8;
+  --color-ink: #141517;
+  --color-ink-body: #2C2B28;
+  --color-ink-muted: #5B5955;
+  --color-ink-subtle: #6E6B64;
+  --color-accent: #8E5D6E;
+  --color-accent-hover: #744757;
+
+  --font-serif: "Fraunces", Georgia, Cambria, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    background-color: #FAF9F6;
+    color: #141517;
+    font-family: var(--font-sans);
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #8E5D6E;
+    outline-offset: 2px;
+  }
+}
+
+@keyframes signature-draw {
+  from {
+    stroke-dashoffset: 680;
+    opacity: 0.2;
+  }
+  to {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+.animate-signature {
+  stroke-dasharray: 680;
+  stroke-dashoffset: 680;
+  animation: signature-draw 2.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-signature {
+    animation: none;
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+}
