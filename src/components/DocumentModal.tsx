@@ -103,6 +103,16 @@ export function DocumentModal({ modal, lang, onClose }: DocumentModalProps) {
                   South Street Seaport, Manhattan, NY
                 </p>
               </div>
+              <div className="pt-2">
+                <a
+                  href={IMAGES.wsProclamationPdf}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-lg bg-[#8E5D6E] text-white px-4 py-2.5 text-xs font-medium hover:bg-[#744757] transition-colors"
+                >
+                  {lang === 'en' ? 'Open original PDF' : 'Ouvrir le PDF original'}
+                </a>
+              </div>
             </div>
           </div>
         </div>

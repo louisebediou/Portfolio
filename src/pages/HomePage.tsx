@@ -77,9 +77,9 @@ export function HomePage({ lang, onNavigate, onOpenLightbox }: HomePageProps) {
         aria-label={lang === 'en' ? 'Areas of expertise' : "Domaines d'expertise"}
         className="bg-[#8E5D6E]/10 border-b border-[#E5E2DC]"
       >
-        <div className="max-w-7xl mx-auto px-6 md:px-8 py-3.5 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-center">
+        <div className="max-w-7xl mx-auto px-6 md:px-8 py-3.5 flex flex-wrap lg:flex-nowrap items-center justify-center gap-x-5 gap-y-2 text-center">
           {t.strip.map((item, idx) => (
-            <div key={item} className="inline-flex items-center gap-6">
+            <div key={item} className="inline-flex items-center gap-5 whitespace-nowrap">
               <span className="font-mono text-xs tracking-wider text-[#744757]">
                 {item}
               </span>

@@ -1,16 +1,14 @@
 import { ArrowLeft } from 'lucide-react';
 import { Language, LightboxMedia, PageId } from '../types';
-import { IMAGES } from '../data/portfolioData';
-import { PortfolioImage } from '../components/PortfolioImage';
 import { InternshipSwitcher } from '../components/InternshipSwitcher';
 
 interface FmsPageProps {
   lang: Language;
   onNavigate: (page: PageId) => void;
-  onOpenLightbox: (media: LightboxMedia) => void;
+  onOpenLightbox?: (media: LightboxMedia) => void;
 }
 
-export function FmsPage({ lang, onNavigate, onOpenLightbox }: FmsPageProps) {
+export function FmsPage({ lang, onNavigate }: FmsPageProps) {
   const t =
     lang === 'en'
       ? {
@@ -35,18 +33,6 @@ export function FmsPage({ lang, onNavigate, onOpenLightbox }: FmsPageProps) {
             {
               title: 'Annual Activity Report',
               body: 'Contributed to drafting the activity report presenting the 374 projects supported by the Foundation.',
-              media: [
-                {
-                  src: IMAGES.fmsFront,
-                  alt: "Première de couverture du Rapport d'activité Fondation pour la Mémoire de la Shoah",
-                  caption: 'Activity Report · Front Cover',
-                },
-                {
-                  src: IMAGES.fmsBack,
-                  alt: "Quatrième de couverture du Rapport d'activité",
-                  caption: 'Activity Report · Back Cover',
-                },
-              ],
             },
             {
               title: 'Social Media & Website',
@@ -97,18 +83,6 @@ export function FmsPage({ lang, onNavigate, onOpenLightbox }: FmsPageProps) {
             {
               title: "Rapport d'activité",
               body: 'Participation à la rédaction du rapport présentant les 374 projets soutenus par la Fondation.',
-              media: [
-                {
-                  src: IMAGES.fmsFront,
-                  alt: "Première de couverture du Rapport d'activité Fondation pour la Mémoire de la Shoah",
-                  caption: "Rapport d'activité · 1ère de couverture",
-                },
-                {
-                  src: IMAGES.fmsBack,
-                  alt: "Quatrième de couverture du Rapport d'activité",
-                  caption: "Rapport d'activité · 4ème de couverture",
-                },
-              ],
             },
             {
               title: 'Réseaux sociaux et site internet',
@@ -208,35 +182,6 @@ export function FmsPage({ lang, onNavigate, onOpenLightbox }: FmsPageProps) {
                     {m.body}
                   </p>
                 </div>
-
-                {m.media && m.media.length > 0 && (
-                  <div className="grid grid-cols-2 gap-3 pt-1">
-                    {m.media.map((item) => (
-                      <div
-                        key={item.caption}
-                        className="rounded-xl border border-[#E5E2DC] bg-[#FAF9F6] p-2 flex flex-col gap-2"
-                      >
-                        <PortfolioImage
-                          src={item.src}
-                          alt={item.alt}
-                          fallbackTitle={item.caption}
-                          className="w-full h-56 sm:h-64 object-cover object-top rounded-lg"
-                          onZoom={() =>
-                            onOpenLightbox({
-                              src: item.src,
-                              alt: item.alt,
-                              caption: item.caption,
-                              subtitle: 'Fondation pour la Mémoire de la Shoah (2023)',
-                            })
-                          }
-                        />
-                        <span className="text-xs font-medium text-[#2C2B28] px-1">
-                          {item.caption}
-                        </span>
-                      </div>
-                    ))}
-                  </div>
-                )}
               </article>
             ))}
           </div>

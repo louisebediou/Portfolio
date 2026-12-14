@@ -1,38 +1,22 @@
 import { Language, PageId } from '../types';
 
 export const IMAGES = {
-  portrait:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBqAeaCwWcqHTAn6wtKU63ou_9Dq9comnqT2jyqb02QRiumxGWtO506n5UsT30rYq1FfgC_bt-HbwbjxlF4SFnjNvZf9a8pa0e8kl6u7mKLvfqmC3xHi6cjtH6Ts4oqlyV3ugMlPqv0IcdPjAHHCpgsLmofVACW8jHFWuMf9zSjYFZnj3vCnFNjsQkCev7wYUz8JSkz7W7STqR3lNEjsu3dnd8u3N-SA834li9WfgeVyi09k_f38TZM',
-  laCroixLanding:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCy_xw_jDr0dqqT4LHTmdrbA-Pigrkx80jwMFHMqAjAtaJagtG843xf6cbvFRaEFdoodlu8H-j3CM6YA_yrO2azllZIaaxwQwqWvOnR7oztMhribhnud1aKPFgMtGqMzanSu72F-J4IZcQr5zaBF8dLPuSyB_2WrtI9mSst3kIsO---Ukx76ijhuMxSr56tVCorNrjlS52ypxweYsh7TqLj6QwQMm7EqEckT63DZqVz0ziAJcD1CjSP8w',
-  laCroixBriefs:
-    'https://lh3.googleusercontent.com/aida/ALJJyrA9K_gHuRsfTr62PtsZb-iqmtkJu46Q4AUlob2-dUyTQuLRv-BxvfDmon6y8jOg1B0qsil01_hj-6fzduYxvWeuOPFIe6aog0rsEX90We9_mvCUqBimbjt89RgLNOePiYR82qxKtXngMTIdm5fm9Hnx7TSPAw1ZGWd1hlhfEllBwvhqBwnPPKZ__ecXBtByOF8sA9j2VdPI1sGY3HqfaWkn-4SzBUTC34LjcXNhewBqSqBfiqawbBT-LQ',
-  laCroixKpis:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBFmiPN9iIqGKTNAlGPUUv0P9o3jlmy8VxkLoKs5upRlrDW8F2dDD1dBL9f1SKW29_kQ5BwX2z4jUR1ARgxNL60dNvXXygSYtz2UwaS2876vTS2pr_lrLbse1Qh5NeussbyygkvHJunzHmv4HWDdAndKrN-PIawlWf-CSz8Ez_uZvxxJtiWA79WBJFqLgZQPNS9iXA1zh_YqQLHW-X2CfGvN7t9QcXbZ6YaPfWQfCQ0R61TyuFLZADqew',
-  laCroixBundle:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBR5pFw9TMz_69vYSwXpWeMNKh08YbbkE4aXf8mcBOxiaBSEhcto7Z232t5UpFuvcQExbGwj9A4PsPC95OfUZg9IobKNs9EZyy9ewNHounbxSf9gtfGt95yUQKv1EG4mEBGqzVqNOvwfeRXs3IjTYaxsUzscu8dRSE2kkOTjGo5-jm7kDfTFrK5jRbAFfsEm4cNF2z_cByaMNUqfegykgE_Ci590ZOeHJD9s9XrGpt5uVlAkUyfj8HflA',
-  laCroixPrimo:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDkmUTANnwx0qMRvWMwgy9BCfxSNFzxiOO0Yhx3CDhHxEfX78k6ficH8hoTeohfpYZSwfTVuyCVKpTS6LOmOk9siZdI_sK1SGmYUCVUXY87YeefHzax9213CIPgglI4ntdTX9_yqAo0vmfRyXMyYXuFVb6YrWDn9Yc6I61o57j8MhVqXVoJ3S5wM-jSvniSqC_G75FT3rbDWfP00O4xfwC0OzF0ZEt-lpbDpmMEL4cdmOepaT6X-LWpbg',
-  laCroixEssentiel:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAyWGq11oE8LpzOfLwU0m7HGtgMtfBWkT1iwvdUGByTW3V61MxdQBb3AGUKwvJKqzep8hW2dxv-18uFqcNhQw29PN015A-pOFXTPffvHMooBxEKmDXIAV6mH8g_CWk_yOaGDWMvxZ5Hq33eN_19FsmIqpTGqgNwi_T2LJB1AXJbfCBYYIrlt9y6Cq1nn3lFSxNGsubzfLZVQiMbu3mSLOHNTib3pLLlQ8NsGkQ3dM7eVpozBTN5Pvyb',
-  wsNl1:
-    'https://lh3.googleusercontent.com/aida/ALJJyrD9El62DhHU8Zx0HYy8yZq1ibaTeMFZeCyjQiDFN3jFlarNgX7fpvEZu1fZjqknrfcOp8VeGlFOvnslJQ8sd93LiBoduLs8N-89OIfXNVGIFtESfunaKYlxfP4WDgvaKo_jsZy1TVOTIHguXKOKDbgHJBVNgUPVY5dAGKd5HDks1qTJGIRgaCjsxDfDmnDb19FzrXMj72buZ_QJWQTAFjA0XXHzOVXKaLRZwgFxWzPN4lxfz1-YqhlxzA',
-  wsNl2:
-    'https://lh3.googleusercontent.com/aida/ALJJyrD_avPUOt9ziK_5zoMezworUcFCoMeCywRrW8pByf8w5JLzA4KFoj-uRA2xFrM0jGzhCDxZ2QeSt6PEQhAMPYBMQKy6S8hS-ISK2wYHGnLGEPzzualzvbUMaKVAKJEtUmJSm1oEDszW78_uDcwUBRxPD17BeqKwyU_jjT8upC2GEfJJ71jKYVWfARkx6RSkus_b9L5mThJvfdvyS9aWifX9kwnHWhNG-MSwtZtMCxEjMMMRrIu2IYnP',
-  wsPoster:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBrK5RDAYq16lEBqZUiQXDSUF83NIz9u9f3H9mI_x6nrI1y7277pVup6fGMxSoRcQY6AANI-sb78UnQUt1PfDQ_GAVLPlqfPm3v0qHXlmQ97D_4VrT7gwSVQeinVingiSuxwO6KYDrts9xOdVZS-DPwaFAnGpEmBXkDf5Ow8R1hAKCimYhm7Z6Ww7gxItLUMkeNWGGxJWa3VkKWdoeXLiEeBDhQKNx5w8xYjBnrMF2ymDB2X-6FV2xtEg',
-  wsRoadbook:
-    'https://lh3.googleusercontent.com/aida/ALJJyrA9hYm9rjIWHGTNXQdpbHWGK6cPBES-ZOtWgM0csmCbmkHLSHVXFJiYOxIx4tS9LZJv6MdP1q4MPu41Djhcx37jtPKtwEL7fqciLTrmq_nhDkDMvkHz2kfvNLeA2IKiCKiI33cRdn4brKXsQPcf9M1K37_QqUpNSrqIGqpZxu3mjHPKxWBwEDpzhu3zgeIJOg_U3_L0XzOI-7-YztLU1k7pbiJ7JpW09xjSHYGSsMTocVVXXzhpFXrpEw',
-  wsProclamation:
-    'https://lh3.googleusercontent.com/aida/ALJJyrB_bnhQEdVnwq0ETSkf362HSi7fGV4lMSsk2S3p14l29mNdsBKXxej5Ohnn_EP6oYX1IC38VJdjBV_4xur2InKPqLW8VV1BwUajZQ9dJ03hq-fi0dtKszWcAgdaGuaz4RUgyVrh8-6vgFD0j3TVKkxhkV9HhIaT6q_hl1T-Ko2exzDeuQugf1iNPl8UCaWQ1kPgyGrEsENpR-zV3rtF8PV34XgPeTH4uN36wnzX0MqDhi4OfL1JlmIToA',
-  fmsFront:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDhtYpS6NSILLwvVXOlkbHecnzLNjtaphBtCVDTJozGwa0lNNvUHciC8o-Vv73naKjkfvcd5TJukHpoXmnmQoPkTjhKBffTsyTCF0oAcciceufQb_rtzeVInd7JR4aAxoWk03JfPjfTyHIiyHOMNlwdPYBRFLGszeDyU2HjWJVWivSHq7CydYiMGv3U4cVAtpbGbMjXm7WASrl_yeFJh7gAFT9LKktMU03h0Zdz2QaRc7R0oX6sMl_kTw',
-  fmsBack:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBqLt4AhbsIQPTaIrt2RGC0wzopmwORtu9HfUtiZeC9Em9Q53VgtMVL9PDzj8MX8_ggCP_W6I9qQuJ_Pnr6kp4emoZWe9hDg0DfSTT5lewF4VIwgrY013xSpZkQ4EIAp_-TWwSb_lcfqCArLLr1ddwonydj-BIMj7Ezo7I_nRGQ89uJQjd6os95ln--TElKafO63Tteu53Rs8EFsdvBAZqlJkoaqedifjrzUgPVlcxdrlS6GdxZ10Dz',
-  chanceCollective:
-    'https://lh3.googleusercontent.com/aida/ALJJyrC0ZBYC-xjBIKAMUezc4wP1Kyt7F-gEKh6o_eY4HlEjzxrnpv2AzQ3WAgAR7R9zff5Ng614Vbe_z8FguDGg18GSqePJhgwHqml7HDDSTeMjcRITWfAC1d7beM0G_9TSwn0TO8WSimb2jQBiOVvlDCsGy8ZJV-QwnQbnPvIJAd67szQ9fHUTU5g68OHiu6-wSgSItxJD43k0o0B5PYJsRsWahsicKOflnLfCmWcbDvEedLHD097kAsfMVg',
-  fdnuLogo:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDa8_hEdnn1pvl0Ih53F_SrmbDswke7Xtg5i3e4JtQDN-fk_6HPCetpmS8_fLkvXoF5dWOvqIILs-hsLBgjUSk-dRRzU-IJBWI_lcnZTjX3Qsly5-oXzRSgYwVVcVAQPR9ZqOvqFRcIVQoX7StGpMfH8iTLTm8YwJ5BfM-goEIrbEZEwb0wWvX8-DB-qko7zAjFQWPH-_Yu-a0wqwtsZv-Z38nhY71VerLoNJ86NAhddTQIVe-2gZ6XIA',
+  portrait: '/assets/aistudio/PortraitLouise_d43eab14.JPG',
+  laCroixLanding: '/assets/aistudio/Landing_page_la_croix_bbd343e2.png',
+  laCroixBriefs: '/assets/aistudio/_60_briefs_graphistes_La_Croix_c008e288.png',
+  laCroixKpis: '/assets/aistudio/KPIs_emails_La_Croix_c4e8a0cb.png',
+  laCroixBundle: '/assets/aistudio/Offre_bundle_-_La_Croix_L_Hebdo_727edfe5.png',
+  laCroixPrimo: '/assets/aistudio/Offre_primo_La_Croix_b038850c.png',
+  laCroixEssentiel: '/assets/aistudio/Offre_essentiel_La_Croix_756d2776.jpg',
+  wsNl1: '/assets/aistudio/Newsletter_Wind_Support_1_eb750720.png',
+  wsNl2: '/assets/aistudio/Newsletter_Wind_Support_2_0b14d049.png',
+  wsPoster: '/assets/aistudio/Poster-Planning-SKIPPER-LOUNGE_d2bc00bc.png',
+  wsRoadbook: '/assets/aistudio/roadbook_Wind_Support_ade671bd.png',
+  wsProclamation: '/assets/aistudio/Commendation_Eric_Adams_page1.png',
+  wsProclamationPdf:
+    '/assets/aistudio/Commendation_from_the_Mayor_Eric_Adams_of_New_York_City-2_17f68a52.pdf',
+  chanceCollective: '/assets/aistudio/Chance_d520b28f.jpg',
+  fdnuLogo: '/assets/aistudio/FDNU_fd46f5d6.jpg',
 };
 
 export const PAGE_TITLES: Record<PageId, Record<Language, string>> = {
@@ -123,7 +107,7 @@ export const HOME_COPY = {
       'Stratégie de marque & CRM',
       'Data & A/B Testing',
       'Événementiel International',
-      'Paris · New York · Milan · Elche',
+      'Communication',
     ],
     manifBody:
       'Ayant grandi en Suisse alémanique et vécu dans quatre pays, j’ai pris conscience qu’un marketing pertinent repose sur une compréhension fine de son public et de ses habitudes culturelles. Forte d’expériences à Paris et à New York au sein de médias, de fondations et d’équipes internationales, j’aspire à piloter des campagnes produits porteuses de sens et d’impact.',
@@ -204,7 +188,7 @@ export const HOME_COPY = {
       'Brand Strategy & CRM',
       'Data & A/B Testing',
       'International Events',
-      'Paris · New York · Milan · Elche',
+      'Communication',
     ],
     manifBody:
       'Having grown up in German-speaking Switzerland and lived in four countries, I realized that relevant marketing relies on a deep understanding of its audience and cultural habits. With experience in Paris and New York across media, foundations, and international teams, I aim to lead meaningful, high-impact product campaigns.',
