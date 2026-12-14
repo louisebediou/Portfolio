@@ -12,9 +12,12 @@ export const IMAGES = {
   wsNl2: '/assets/aistudio/Newsletter_Wind_Support_2_0b14d049.png',
   wsPoster: '/assets/aistudio/Poster-Planning-SKIPPER-LOUNGE_d2bc00bc.png',
   wsRoadbook: '/assets/aistudio/roadbook_Wind_Support_ade671bd.png',
-  wsProclamation: '/assets/aistudio/Commendation_Eric_Adams_page1.png',
+  wsPressRelease: '/assets/aistudio/Commendation_Eric_Adams_page1.png',
+  wsProclamation: '/assets/aistudio/Proclamation_eec6c7ea.jpg',
   wsProclamationPdf:
     '/assets/aistudio/Commendation_from_the_Mayor_Eric_Adams_of_New_York_City-2_17f68a52.pdf',
+  fmsFront: '/assets/aistudio/fms_front_cover.png',
+  fmsBack: '/assets/aistudio/fms_back_cover.png',
   chanceCollective: '/assets/aistudio/Chance_d520b28f.jpg',
   fdnuLogo: '/assets/aistudio/FDNU_fd46f5d6.jpg',
 };

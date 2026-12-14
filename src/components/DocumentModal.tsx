@@ -61,9 +61,9 @@ export function DocumentModal({ modal, lang, onClose }: DocumentModalProps) {
           <div className="overflow-y-auto p-6 grid grid-cols-1 md:grid-cols-12 gap-6 bg-white">
             <div className="md:col-span-6">
               <PortfolioImage
-                src={IMAGES.wsProclamation}
-                alt="Proclamation officielle Wind Support Day par le Maire Eric Adams"
-                fallbackTitle="Wind Support Day Proclamation"
+                src={IMAGES.wsPressRelease}
+                alt="Press Release — Wind Support NYC Receives Commendation from Mayor Eric Adams"
+                fallbackTitle="Press Release · Mayor Eric Adams Proclamation"
                 className="w-full rounded-xl border border-[#E5E2DC] object-contain"
               />
             </div>
