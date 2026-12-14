@@ -101,6 +101,14 @@ export function LaCroixPage({
               title: 'Sales Coordination & Project Management',
               body: 'Organized and led monthly meetings with sales and customer experience teams, presenting the editorial calendar, upcoming campaigns, and sales enablement kits. Gathered field feedback to refine campaigns and coordinated end-to-end delivery across designers, sales, customer experience, and tech teams.',
               fullWidth: true,
+              media: [
+                {
+                  src: IMAGES.laCroixProg,
+                  alt: "La Croix L'Hebdo — February 2026 Editorial Programming Presentation",
+                  caption: "La Croix L'Hebdo · February 2026 Editorial Programming",
+                  imgClass: 'w-full h-auto rounded-lg',
+                },
+              ],
             },
           ],
           toolsTitle: 'Tools Used',
@@ -203,6 +211,14 @@ export function LaCroixPage({
               title: 'Coordination commerciale et gestion de projet',
               body: "J'ai organisé et animé les réunions mensuelles avec les équipes commerciales et expérience client. J'y présentais le programme éditorial, les campagnes à venir et les supports de vente. Je recueillais les retours du terrain pour les intégrer aux dispositifs, et je préparais des supports pour faciliter l'appropriation des campagnes. Je suivais chaque campagne de la conception à la diffusion, en coordonnant graphistes, commerciaux, expérience client et équipes digitales.",
               fullWidth: true,
+              media: [
+                {
+                  src: IMAGES.laCroixProg,
+                  alt: "La Croix L'Hebdo — Présentation Programmation Février 2026",
+                  caption: "La Croix L'Hebdo · Programmation Février 2026",
+                  imgClass: 'w-full h-auto rounded-lg',
+                },
+              ],
             },
           ],
           toolsTitle: 'Outils utilisés',
@@ -311,7 +327,11 @@ export function LaCroixPage({
                 {m.media && m.media.length > 0 && (
                   <div
                     className={`grid gap-4 pt-1 ${
-                      m.media.length > 1 ? 'grid-cols-1 sm:grid-cols-2' : 'grid-cols-1'
+                      m.media.length > 1
+                        ? 'grid-cols-1 sm:grid-cols-2'
+                        : m.fullWidth
+                          ? 'grid-cols-1 max-w-2xl'
+                          : 'grid-cols-1'
                     }`}
                   >
                     {m.media.map((item) => (

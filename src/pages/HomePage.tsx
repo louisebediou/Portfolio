@@ -189,7 +189,68 @@ export function HomePage({ lang, onNavigate, onOpenLightbox }: HomePageProps) {
                   },
                 ],
               };
+
+              const chapterStripLogos: Partial<
+                Record<PageId, { src: string; alt: string; box: string }[]>
+              > = {
+                formation: [
+                  {
+                    src: '/assets/logos/efap.svg',
+                    alt: 'Logo EFAP',
+                    box: 'h-8 w-12 px-1.5 py-1 bg-white',
+                  },
+                  {
+                    src: '/assets/logos/saintetherese.png',
+                    alt: 'Logo Institution Sainte Thérèse',
+                    box: 'h-8 w-8 p-1 bg-white',
+                  },
+                  {
+                    src: '/assets/logos/umh.png',
+                    alt: 'Logo Universidad Miguel Hernández (UMH)',
+                    box: 'h-8 w-8 p-1 bg-white',
+                  },
+                  {
+                    src: '/assets/logos/iulm-favicon.png',
+                    alt: 'Logo Università IULM',
+                    box: 'h-8 w-8 p-1 bg-white',
+                  },
+                  {
+                    src: '/assets/logos/columbia.svg',
+                    alt: 'Logo Columbia University',
+                    box: 'h-8 w-20 px-1.5 py-1 bg-white',
+                  },
+                ],
+                engagements: [
+                  {
+                    src: '/assets/logos/chance.avif',
+                    alt: 'Logo Chance',
+                    box: 'h-8 w-14 px-1.5 py-1 bg-white',
+                  },
+                  {
+                    src: '/assets/logos/edh.png',
+                    alt: 'Logo ASAP / Groupe EDH',
+                    box: 'h-8 w-12 px-1.5 py-1 bg-[#141517]',
+                  },
+                  {
+                    src: '/assets/logos/escal.png',
+                    alt: 'Logo Association ESCAL',
+                    box: 'h-8 w-12 px-1 py-0.5 bg-white',
+                  },
+                  {
+                    src: '/assets/logos/fdnu.png',
+                    alt: 'Logo FDNU',
+                    box: 'h-8 w-8 p-1 bg-[#141517]',
+                  },
+                  {
+                    src: '/assets/logos/andmrf-medaille.jpg',
+                    alt: 'Logo Association des Descendants des Médaillés de la Résistance',
+                    box: 'h-8 w-8 p-0.5 bg-white',
+                  },
+                ],
+              };
+
               const logos = expLogos[chapter.id];
+              const stripLogos = chapterStripLogos[chapter.id];
 
               return (
                 <button
@@ -226,6 +287,22 @@ export function HomePage({ lang, onNavigate, onOpenLightbox }: HomePageProps) {
                     <p className="text-sm text-[#5B5955] leading-relaxed">
                       {chapter.body}
                     </p>
+                    {stripLogos && (
+                      <div className="flex flex-wrap items-center gap-1.5 pt-2">
+                        {stripLogos.map((logo) => (
+                          <span
+                            key={logo.src}
+                            className={`${logo.box} rounded-lg border border-[#E5E2DC] flex items-center justify-center shrink-0`}
+                          >
+                            <img
+                              src={logo.src}
+                              alt={logo.alt}
+                              className="max-h-full max-w-full object-contain"
+                            />
+                          </span>
+                        ))}
+                      </div>
+                    )}
                   </div>
                   <span className="text-xs font-medium text-[#8E5D6E]">
                     {t.seePage}

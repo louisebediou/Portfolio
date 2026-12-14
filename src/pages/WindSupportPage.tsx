@@ -33,17 +33,17 @@ export function WindSupportPage({
           races: [
             {
               title: 'The Transat CIC',
-              body: 'A solo transatlantic race from Lorient to New York in IMOCA and Class 40. For its 15th edition, it returned to New York after an eight-year absence. After eight days in the North Atlantic, the first boats crossed the finish line in early May. Wind Support spent months preparing the arrival with race organizer OC Sport, welcoming boats at One 15 Brooklyn Marina, coordinating finish-line interception with race direction, and managing communications with the New York Coast Guard. The Brittany Festival and awards ceremony took place aboard the Wavertree in the presence of the Mayor of Lorient.',
+              body: 'A solo transatlantic race from Lorient to New York in IMOCA and Class 40. For its 15th edition, it returned to New York after an eight-year absence. Wind Support spent months preparing the arrival with race organizer OC Sport, welcoming boats at One 15 Brooklyn Marina and coordinating finish-line interception with race direction. The Brittany Festival and awards ceremony took place aboard the Wavertree in the presence of the Mayor of Lorient.',
             },
             {
               title: 'The New York Vendée',
-              body: 'The final qualifying race before the Vendée Globe, from New York to Les Sables-d’Olonne, with around thirty skippers at the start on May 29 (up from 14 in the inaugural 2016 edition). Wind Support integrated it into its New York program with an opening cocktail at the New York Yacht Club on May 23 bringing together organizers, sponsors, and skippers. On May 24, the Vendée Liberty gave New Yorkers an on-water exhibition as ~30 IMOCAs raced between the Statue of Liberty and Governors Island before spectators on the island.',
+              body: 'The final qualifying race before the Vendée Globe, from New York to Les Sables-d’Olonne, with around thirty skippers. Wind Support integrated it into its New York program with an opening cocktail at the New York Yacht Club on May 23 bringing together organizers, sponsors, and skippers. On May 24, the Vendée Liberty gave New Yorkers an on-water exhibition as ~30 IMOCAs raced between the Statue of Liberty and Governors Island before spectators on the island.',
             },
           ],
           loungeTitle: 'A Hub at the Heart of South Street Seaport',
           loungeParagraphs: [
             'To accompany the arrival of both transatlantic races, Wind Support opened the Skipper Lounge, an event venue and art gallery at South Street Seaport. From March 27 to June 15, 2024, it served as a meeting hub for skippers, shore teams, partners, institutions, and the New York public.',
-            'The Skipper Lounge hosted conferences and crew meet-and-greets, including the crew of Grain de Sail II—the largest modern cargo sailboat—on its inaugural zero-emission crossing to New York with 350 tonnes of freight. It also hosted the Wind Support Summit on wind propulsion in the energy mix, as well as the opening reception for the exhibition Odas Marinas: The Ocean Unbound.',
+            'The Skipper Lounge hosted conferences and crew meet-and-greets, including the crew of Grain de Sail II—the largest modern cargo sailboat—on its inaugural zero-emission crossing to New York. It also hosted the Wind Support Summit on wind propulsion in the energy mix, as well as the opening reception for the exhibition Odas Marinas: The Ocean Unbound.',
           ],
           missionsTitle: 'My Responsibilities',
           missions: [
@@ -130,7 +130,7 @@ export function WindSupportPage({
             '“I have worked with many interns over the years, and ',
           quoteBold: 'Louise is the best I have ever had.',
           quoteMiddle:
-            ' [...] She understood that a strong program needs more than good promotion: its events, partnerships, communications, and guest experience have to work together. [...] She was equally at ease with the behind-the-scenes work of an installation and the demands of a room full of discerning guests. [...] Louise joined a demanding project and made herself useful from the moment she arrived. She brought original ideas, sound judgment, and the willingness to do the practical work behind them. I trusted her with real responsibility, and she repeatedly earned that trust. Any organization would be fortunate to have her. ',
+            ' [...] She understood that a strong program needs more than good promotion: its events, partnerships, communications, and guest experience have to work together. [...] Louise joined a demanding project and made herself useful from the moment she arrived. She brought original ideas, sound judgment, and the willingness to do the practical work behind them. I trusted her with real responsibility, and she repeatedly earned that trust. Any organization would be fortunate to have her. ',
           quoteEndBold: 'I recommend her without hesitation.',
           quoteClose: '”',
           quoteAuthor: 'Allicette Torres',
@@ -154,17 +154,17 @@ export function WindSupportPage({
           races: [
             {
               title: 'La Transat CIC',
-              body: "Course transatlantique en solitaire reliant Lorient à New York, courue en IMOCA et en Class 40. Pour sa 15e édition, elle revenait à New York après huit ans d'absence. Après huit jours de course dans l'Atlantique Nord, les premiers bateaux ont franchi la ligne d'arrivée début mai. Wind Support a préparé cette arrivée pendant plusieurs mois avec l'organisation de la course, OC Sport. Le jour J, l'équipe a accueilli les bateaux à la marina One 15 de Brooklyn, a coordonné l'interception des bateaux sur la ligne d'arrivée avec la direction de course, et a assuré la communication avec les garde-côtes du secteur de New York. La Fête de la Bretagne et la cérémonie de remise des prix ont ensuite eu lieu à bord du Wavertree, en présence du maire de Lorient.",
+              body: "Course transatlantique en solitaire reliant Lorient à New York, courue en IMOCA et en Class 40. Pour sa 15e édition, elle revenait à New York après huit ans d'absence. Wind Support a préparé cette arrivée pendant plusieurs mois avec l'organisation de la course, OC Sport. Le jour J, l'équipe a accueilli les bateaux à la marina One 15 de Brooklyn et a coordonné l'interception des bateaux sur la ligne d'arrivée avec la direction de course. La Fête de la Bretagne et la cérémonie de remise des prix ont ensuite eu lieu à bord du Wavertree, en présence du maire de Lorient.",
             },
             {
               title: 'La New York Vendée',
-              body: "Dernière course qualificative avant le Vendée Globe, entre New York et Les Sables-d'Olonne, avec une trentaine de skippers au départ le 29 mai, contre 14 lors de la première édition en 2016. Elle permet aux favoris de se mesurer une dernière fois avant le grand départ. Wind Support l'a intégrée à sa programmation new-yorkaise, avec un cocktail d'ouverture au New York Yacht Club le 23 mai, réunissant organisateurs, sponsors et skippers. Le 24 mai, la Vendée Liberty a offert au public new-yorkais un spectacle en pleine baie : une trentaine d'IMOCA y ont régaté entre la Statue de la Liberté et Governors Island, avec un public installé sur l'île.",
+              body: "Dernière course qualificative avant le Vendée Globe, entre New York et Les Sables-d'Olonne, avec une trentaine de skippers. Elle permet aux favoris de se mesurer une dernière fois avant le grand départ. Wind Support l'a intégrée à sa programmation new-yorkaise, avec un cocktail d'ouverture au New York Yacht Club le 23 mai, réunissant organisateurs, sponsors et skippers. Le 24 mai, la Vendée Liberty a offert au public new-yorkais un spectacle en pleine baie : une trentaine d'IMOCA y ont régaté entre la Statue de la Liberté et Governors Island, avec un public installé sur l'île.",
             },
           ],
           loungeTitle: 'Un projet au cœur de South Street Seaport',
           loungeParagraphs: [
             "Pour accompagner l'arrivée des deux courses transatlantiques, Wind Support a ouvert le Skipper Lounge, un espace événementiel et une galerie d'art installé au South Street Seaport. Du 27 mars au 15 juin 2024, il a servi de point de rencontre entre skippers, équipes, partenaires, institutions et public new-yorkais.",
-            "Dans ce cadre, le Skipper Lounge a accueilli des conférences et des rencontres avec les équipages. Il a notamment reçu la visite de l'équipage de Grain de Sail II, le plus grand cargo à voile moderne, qui effectuait sa traversée inaugurale vers New York avec 350 tonnes de marchandises transportées sans émissions. Il a aussi accueilli le Wind Support Summit, consacré à la place de la propulsion vélique dans le mix énergétique. Enfin, l'espace a organisé un vernissage pour l'exposition Odas Marinas: The Ocean Unbound.",
+            "Dans ce cadre, le Skipper Lounge a accueilli des conférences et des rencontres avec les équipages. Il a notamment reçu la visite de l'équipage de Grain de Sail II, le plus grand cargo à voile moderne, qui effectuait sa traversée inaugurale sans émissions vers New York. Il a aussi accueilli le Wind Support Summit, consacré à la place de la propulsion vélique dans le mix énergétique. Enfin, l'espace a organisé un vernissage pour l'exposition Odas Marinas: The Ocean Unbound.",
           ],
           missionsTitle: 'Mes missions',
           missions: [
@@ -251,7 +251,7 @@ export function WindSupportPage({
             '« J’ai travaillé avec de nombreux stagiaires au fil des années, et ',
           quoteBold: 'Louise est la meilleure que j’aie jamais eue.',
           quoteMiddle:
-            " [...] Elle a compris qu’un programme réussi exige bien plus qu’une bonne promotion : événements, partenariats, communication et expérience des invités doivent fonctionner de concert. [...] Elle était tout aussi à l’aise dans les coulisses d’un montage que face à une salle remplie d’invités exigeants. [...] Louise a rejoint un projet exigeant et s’est rendue utile dès son arrivée. Elle a apporté des idées originales, un jugement sûr et la volonté d’accomplir le travail concret nécessaire à leur réalisation. Je lui ai confié de véritables responsabilités, et elle s’est montrée à la hauteur à chaque étape. Toute organisation aurait beaucoup de chance de pouvoir compter sur elle. ",
+            " [...] Elle a compris qu’un programme réussi exige bien plus qu’une bonne promotion : événements, partenariats, communication et expérience des invités doivent fonctionner de concert. [...] Louise a rejoint un projet exigeant et s’est rendue utile dès son arrivée. Elle a apporté des idées originales, un jugement sûr et la volonté d’accomplir le travail concret nécessaire à leur réalisation. Je lui ai confié de véritables responsabilités, et elle s’est montrée à la hauteur à chaque étape. Toute organisation aurait beaucoup de chance de pouvoir compter sur elle. ",
           quoteEndBold: 'Je la recommande sans hésitation.',
           quoteClose: ' »',
           quoteAuthor: 'Allicette Torres',

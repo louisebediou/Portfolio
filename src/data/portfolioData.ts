@@ -8,6 +8,7 @@ export const IMAGES = {
   laCroixBundle: '/assets/aistudio/Offre_bundle_-_La_Croix_L_Hebdo_727edfe5.png',
   laCroixPrimo: '/assets/aistudio/Offre_primo_La_Croix_b038850c.png',
   laCroixEssentiel: '/assets/aistudio/Offre_essentiel_La_Croix_756d2776.jpg',
+  laCroixProg: '/assets/aistudio/IMG_6470_836c956f.jpg',
   wsNl1: '/assets/aistudio/Newsletter_Wind_Support_1_eb750720.png',
   wsNl2: '/assets/aistudio/Newsletter_Wind_Support_2_0b14d049.png',
   wsPoster: '/assets/aistudio/Poster-Planning-SKIPPER-LOUNGE_d2bc00bc.png',
@@ -183,7 +184,7 @@ export const HOME_COPY = {
   },
   en: {
     heroSub:
-      '5th-year student at EFAP Paris (100% English track), Louise combines 360° campaign management, brand strategy, and international experience across Paris, New York, Milan, and Elche. Available from April 2027.',
+      '5th-year student at EFAP Paris (100% English track), I combine 360° campaign management, brand strategy, and international experience across Paris, New York, Milan, and Elche. Available from April 2027.',
     heroCtaExp: 'Explore internships',
     heroCtaContact: 'Contact & Resume',
     strip: [
