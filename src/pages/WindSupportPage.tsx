@@ -65,6 +65,15 @@ export function WindSupportPage({
             {
               title: 'Partnerships, Outreach & Marketing Initiatives',
               body: 'Developed partnerships and B2B outreach, and contributed to positioning Wind Support across diverse audiences in a Franco-American environment.',
+              media: [
+                {
+                  src: IMAGES.wsRoadbook,
+                  alt: 'Roadbook Welcome to New York City — Wind Support & New York Vendée',
+                  caption: 'Roadbook · New York Vendée',
+                  subtitle: 'Wind Support · New York (2024)',
+                  fitClass: 'object-cover',
+                },
+              ],
             },
             {
               title: 'Trade Show & Product Launch (New York Boat Show)',
@@ -99,18 +108,11 @@ export function WindSupportPage({
               hasProclamationPdf: true,
               media: [
                 {
-                  src: IMAGES.wsRoadbook,
-                  alt: 'Roadbook Welcome to New York City — Wind Support & New York Vendée',
-                  caption: 'Roadbook · New York Vendée',
-                  subtitle: 'Wind Support · New York (2024)',
-                  fitClass: 'object-cover',
-                },
-                {
                   src: IMAGES.wsProclamation,
                   alt: 'Official Wind Support NYC Day Proclamation by Mayor Eric Adams',
                   caption: 'Proclamation · Wind Support Day',
                   subtitle: 'City of New York · April 4, 2024',
-                  fitClass: 'object-cover object-top',
+                  fitClass: 'object-contain bg-white',
                 },
               ],
             },
@@ -176,6 +178,15 @@ export function WindSupportPage({
             {
               title: 'Partenariats, prospection et initiatives marketing',
               body: 'Développement de partenariats et prospection, réflexion sur le positionnement de Wind Support auprès de publics variés, dans un contexte franco-américain.',
+              media: [
+                {
+                  src: IMAGES.wsRoadbook,
+                  alt: 'Roadbook Welcome to New York City — Wind Support & New York Vendée',
+                  caption: 'Roadbook · New York Vendée',
+                  subtitle: 'Wind Support · New York (2024)',
+                  fitClass: 'object-cover',
+                },
+              ],
             },
             {
               title: 'Salon et lancement produit (New York Boat Show)',
@@ -210,18 +221,11 @@ export function WindSupportPage({
               hasProclamationPdf: true,
               media: [
                 {
-                  src: IMAGES.wsRoadbook,
-                  alt: 'Roadbook Welcome to New York City — Wind Support & New York Vendée',
-                  caption: 'Roadbook · New York Vendée',
-                  subtitle: 'Wind Support · New York (2024)',
-                  fitClass: 'object-cover',
-                },
-                {
                   src: IMAGES.wsProclamation,
                   alt: 'Proclamation officielle Wind Support NYC Day par le Maire Eric Adams',
                   caption: 'Proclamation · Wind Support Day',
                   subtitle: 'City of New York · April 4, 2024',
-                  fitClass: 'object-cover object-top',
+                  fitClass: 'object-contain bg-white',
                 },
               ],
             },
@@ -360,7 +364,9 @@ export function WindSupportPage({
                 {m.media && m.media.length > 0 && (
                   <div
                     className={`grid gap-4 pt-1 ${
-                      m.media.length > 1 ? 'grid-cols-1 sm:grid-cols-2' : 'grid-cols-1'
+                      m.media.length > 1 || m.fullWidth
+                        ? 'grid-cols-1 sm:grid-cols-2'
+                        : 'grid-cols-1'
                     }`}
                   >
                     {m.media.map((item) => (
