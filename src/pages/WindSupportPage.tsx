@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, FileText } from 'lucide-react';
+import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { Language, LightboxMedia, PageId } from '../types';
 import { IMAGES } from '../data/portfolioData';
 import { PortfolioImage } from '../components/PortfolioImage';
@@ -8,14 +8,12 @@ interface WindSupportPageProps {
   lang: Language;
   onNavigate: (page: PageId) => void;
   onOpenLightbox: (media: LightboxMedia) => void;
-  onOpenProclamation: () => void;
 }
 
 export function WindSupportPage({
   lang,
   onNavigate,
   onOpenLightbox,
-  onOpenProclamation,
 }: WindSupportPageProps) {
   const t =
     lang === 'en'
@@ -58,7 +56,7 @@ export function WindSupportPage({
                   alt: 'Skipper Lounge event schedule poster — Wind Support NYC',
                   caption: 'Schedule · Skipper Lounge',
                   subtitle: 'Wind Support · New York (2024)',
-                  fitClass: 'object-cover object-top',
+                  fitClass: 'object-contain bg-white',
                 },
               ],
             },
@@ -71,7 +69,7 @@ export function WindSupportPage({
                   alt: 'Roadbook Welcome to New York City — Wind Support & New York Vendée',
                   caption: 'Roadbook · New York Vendée',
                   subtitle: 'Wind Support · New York (2024)',
-                  fitClass: 'object-cover',
+                  fitClass: 'object-contain bg-white',
                 },
               ],
             },
@@ -90,14 +88,14 @@ export function WindSupportPage({
                   alt: 'Skipper Lounge Newsletter Page 1 — Wind Support NYC',
                   caption: 'Skipper Lounge Newsletter · Page 1',
                   subtitle: 'Wind Support · New York (2024)',
-                  fitClass: 'object-cover object-top',
+                  fitClass: 'object-contain bg-white',
                 },
                 {
                   src: IMAGES.wsNl2,
                   alt: 'Skipper Lounge Newsletter Page 2 — Wind Support NYC',
                   caption: 'Skipper Lounge Newsletter · Page 2',
                   subtitle: 'Wind Support · New York (2024)',
-                  fitClass: 'object-cover object-top',
+                  fitClass: 'object-contain bg-white',
                 },
               ],
             },
@@ -105,7 +103,6 @@ export function WindSupportPage({
               title: 'Communications & Press Relations',
               body: 'Drafted press releases—including the NYC Mayor’s Commendation declaring April 4, 2024 « Wind Support Day ». Designed the newsletter and event posters, and authored the roadbook for Vendée Globe organizers, elected officials, and visiting teams.',
               fullWidth: true,
-              hasProclamationPdf: true,
               media: [
                 {
                   src: IMAGES.wsPressRelease,
@@ -119,21 +116,23 @@ export function WindSupportPage({
                   alt: 'Official Wind Support NYC Day Proclamation signed by Mayor Eric Adams',
                   caption: 'Proclamation · Wind Support NYC Day',
                   subtitle: 'Office of the Mayor · City of New York · April 4, 2024',
-                  fitClass: 'object-cover object-top',
+                  fitClass: 'object-contain bg-white',
                 },
               ],
             },
           ],
-          wsPdf: 'Press Release · Mayor Eric Adams Proclamation (PDF)',
           takeawayTitle: 'Key Takeaways',
           takeawayParagraphs: [
             'This experience taught me that a successful program relies on seamless alignment between events, partnerships, communications, and guest experience. In a close-knit team, I contributed across the full chain: from strategy and prospecting to communications, event setup, and VIP hosting.',
             'That versatility unfolded at the crossroads of sailing, art, culture, clean-tech innovation, and major international sporting events—teaching me to understand an audience thoroughly before speaking to it.',
           ],
-          quoteOpen: '“',
-          quoteBold: 'Louise is the best intern I have ever had.',
-          quoteRest:
-            ' [...] She brought original ideas, sound judgment, and the willingness to do the practical work behind them.”',
+          quoteOpen:
+            '“I have worked with many interns over the years, and ',
+          quoteBold: 'Louise is the best I have ever had.',
+          quoteMiddle:
+            ' [...] She understood that a strong program needs more than good promotion: its events, partnerships, communications, and guest experience have to work together. [...] She was equally at ease with the behind-the-scenes work of an installation and the demands of a room full of discerning guests. [...] Louise joined a demanding project and made herself useful from the moment she arrived. She brought original ideas, sound judgment, and the willingness to do the practical work behind them. I trusted her with real responsibility, and she repeatedly earned that trust. Any organization would be fortunate to have her. ',
+          quoteEndBold: 'I recommend her without hesitation.',
+          quoteClose: '”',
           quoteAuthor: 'Allicette Torres',
           quoteRole: 'Marketing Director · Former Supervisor, Wind Support NYC',
           prevLabel: 'La Croix · Bayard (2026)',
@@ -178,7 +177,7 @@ export function WindSupportPage({
                   alt: 'Affiche Planning du Skipper Lounge — Wind Support NYC',
                   caption: 'Planning · Skipper Lounge',
                   subtitle: 'Wind Support · New York (2024)',
-                  fitClass: 'object-cover object-top',
+                  fitClass: 'object-contain bg-white',
                 },
               ],
             },
@@ -191,7 +190,7 @@ export function WindSupportPage({
                   alt: 'Roadbook Welcome to New York City — Wind Support & New York Vendée',
                   caption: 'Roadbook · New York Vendée',
                   subtitle: 'Wind Support · New York (2024)',
-                  fitClass: 'object-cover',
+                  fitClass: 'object-contain bg-white',
                 },
               ],
             },
@@ -210,14 +209,14 @@ export function WindSupportPage({
                   alt: 'Skipper Lounge Newsletter Page 1 — Wind Support NYC',
                   caption: 'Skipper Lounge Newsletter · Page 1',
                   subtitle: 'Wind Support · New York (2024)',
-                  fitClass: 'object-cover object-top',
+                  fitClass: 'object-contain bg-white',
                 },
                 {
                   src: IMAGES.wsNl2,
                   alt: 'Skipper Lounge Newsletter Page 2 — Wind Support NYC',
                   caption: 'Skipper Lounge Newsletter · Page 2',
                   subtitle: 'Wind Support · New York (2024)',
-                  fitClass: 'object-cover object-top',
+                  fitClass: 'object-contain bg-white',
                 },
               ],
             },
@@ -225,7 +224,6 @@ export function WindSupportPage({
               title: 'Communication et relations presse',
               body: "Rédaction de communiqués de presse, dont celui sur la distinction de la mairie de New York, qui a déclaré le 4 avril 2024 « Wind Support Day ». Conception de la newsletter et des affiches de programmation et rédaction du roadbook destiné à l'organisation du Vendée Globe, aux élus et aux équipes (skippers, etc.) venant à New York.",
               fullWidth: true,
-              hasProclamationPdf: true,
               media: [
                 {
                   src: IMAGES.wsPressRelease,
@@ -239,21 +237,23 @@ export function WindSupportPage({
                   alt: 'Proclamation officielle Wind Support NYC Day signée par le Maire Eric Adams',
                   caption: 'Proclamation · Wind Support NYC Day',
                   subtitle: 'Office of the Mayor · City of New York · 4 avril 2024',
-                  fitClass: 'object-cover object-top',
+                  fitClass: 'object-contain bg-white',
                 },
               ],
             },
           ],
-          wsPdf: 'Communiqué · Proclamation Eric Adams (PDF)',
           takeawayTitle: "Ce que j'en retiens",
           takeawayParagraphs: [
             "Cette expérience m'a appris qu'un programme réussi tient à la cohérence entre événements, partenariats, communication et expérience client. Grâce à la taille humaine de la structure, j'ai pu intervenir sur toute la chaîne : de la stratégie et de la prospection à la communication, de la préparation d'un événement à l'accueil des invités.",
             "Cette polyvalence s'est exercée dans un environnement qui mêlait voile, art, culture, innovation et grands événements internationaux. J'y ai aussi appris à comprendre un public avant de lui parler et à adapter mon message à son univers.",
           ],
-          quoteOpen: '« ',
-          quoteBold: "Louise est la meilleure stagiaire avec qui j'aie jamais travaillé.",
-          quoteRest:
-            " [...] Elle a apporté des idées originales, un jugement sûr et la volonté d'accomplir le travail concret nécessaire à leur réalisation. »",
+          quoteOpen:
+            '« J’ai travaillé avec de nombreux stagiaires au fil des années, et ',
+          quoteBold: 'Louise est la meilleure que j’aie jamais eue.',
+          quoteMiddle:
+            " [...] Elle a compris qu’un programme réussi exige bien plus qu’une bonne promotion : événements, partenariats, communication et expérience des invités doivent fonctionner de concert. [...] Elle était tout aussi à l’aise dans les coulisses d’un montage que face à une salle remplie d’invités exigeants. [...] Louise a rejoint un projet exigeant et s’est rendue utile dès son arrivée. Elle a apporté des idées originales, un jugement sûr et la volonté d’accomplir le travail concret nécessaire à leur réalisation. Je lui ai confié de véritables responsabilités, et elle s’est montrée à la hauteur à chaque étape. Toute organisation aurait beaucoup de chance de pouvoir compter sur elle. ",
+          quoteEndBold: 'Je la recommande sans hésitation.',
+          quoteClose: ' »',
           quoteAuthor: 'Allicette Torres',
           quoteRole: 'Ancienne responsable de stage, Wind Support NYC',
           prevLabel: 'La Croix · Bayard (2026)',
@@ -392,7 +392,7 @@ export function WindSupportPage({
                           src={item.src}
                           alt={item.alt}
                           fallbackTitle={item.caption}
-                          className={`w-full h-72 sm:h-80 rounded-lg ${item.fitClass}`}
+                          className="w-full h-auto rounded-lg"
                           onZoom={() =>
                             onOpenLightbox({
                               src: item.src,
@@ -409,25 +409,12 @@ export function WindSupportPage({
                     ))}
                   </div>
                 )}
-
-                {m.hasProclamationPdf && (
-                  <div className="pt-1">
-                    <button
-                      type="button"
-                      onClick={onOpenProclamation}
-                      className="inline-flex items-center gap-2 rounded-lg border border-[#E5E2DC] bg-[#FAF9F6] px-4 py-2.5 text-xs font-medium text-[#141517] hover:border-[#8E5D6E] hover:text-[#8E5D6E] transition-colors cursor-pointer"
-                    >
-                      <FileText className="w-4 h-4 text-[#8E5D6E]" aria-hidden="true" />
-                      <span>{t.wsPdf}</span>
-                    </button>
-                  </div>
-                )}
               </article>
             ))}
           </div>
         </section>
 
-        {/* Ce que j'en retiens + Quote */}
+        {/* Outils utilisés */}
         <section className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           <div className="lg:col-span-7 rounded-2xl border border-[#E5E2DC] bg-white p-6 md:p-8 space-y-4">
             <h2 className="font-serif text-2xl font-medium tracking-tight text-[#141517]">
@@ -441,12 +428,16 @@ export function WindSupportPage({
           </div>
 
           <blockquote className="lg:col-span-5 rounded-2xl border border-[#8E5D6E]/40 bg-white p-6 md:p-8 flex flex-col justify-between gap-6">
-            <p className="text-sm leading-relaxed text-[#2C2B28]">
+            <p className="font-serif italic text-[15px] sm:text-base leading-relaxed text-[#4A4742]">
               {t.quoteOpen}
-              <strong className="font-semibold text-[#141517]">
+              <strong className="font-bold text-[#141517]">
                 {t.quoteBold}
               </strong>
-              {t.quoteRest}
+              {t.quoteMiddle}
+              <strong className="font-bold text-[#141517]">
+                {t.quoteEndBold}
+              </strong>
+              {t.quoteClose}
             </p>
             <footer className="border-t border-[#E5E2DC] pt-4">
               <p className="font-serif text-lg font-medium tracking-tight text-[#141517]">

@@ -30,7 +30,7 @@ export function LightboxModal({ media, lang, onClose }: LightboxModalProps) {
       onClick={onClose}
     >
       <div
-        className="relative max-w-5xl w-full bg-[#FAF9F6] border border-[#E5E2DC] rounded-2xl overflow-hidden shadow-2xl"
+        className="relative max-w-6xl w-full bg-[#FAF9F6] border border-[#E5E2DC] rounded-2xl overflow-hidden shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center justify-between gap-4 px-5 py-3.5 border-b border-[#E5E2DC] bg-white">
@@ -54,12 +54,12 @@ export function LightboxModal({ media, lang, onClose }: LightboxModalProps) {
           </button>
         </div>
 
-        <div className="p-4 md:p-6 bg-white flex items-center justify-center max-h-[78vh] overflow-auto">
+        <div className="p-4 md:p-6 bg-white flex items-center justify-center max-h-[85vh] overflow-auto">
           <PortfolioImage
             src={media.src}
             alt={media.alt}
             fallbackTitle={media.caption}
-            className="max-h-[70vh] w-auto object-contain rounded-lg"
+            className="max-h-[78vh] w-auto object-contain rounded-lg"
           />
         </div>
       </div>

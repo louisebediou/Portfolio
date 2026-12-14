@@ -66,9 +66,9 @@ export function FmsPage({ lang, onNavigate, onOpenLightbox }: FmsPageProps) {
             'My proudest achievement was the contact database: starting from numerous disorganized files, I delivered a single, reliable tool on schedule and trained colleagues to adopt it, discovering how structured data empowers communications. I also loved uniting communications and history—a passion of mine—and was later invited back to my high school to present this internship to senior students studying “History and Memory” in geopolitics.',
           ],
           quotePrefix:
-            '“Louise a fait son stage de première année à la Fondation pour la Mémoire de la Shoah. Elle a fait preuve d’une grande autonomie, d’esprit d’initiative, de capacités de travail et d’adaptation, tout en sachant s’intégrer à l’équipe dans la discrétion et la gentillesse. ',
+            '“Louise completed her first-year internship at the Foundation for the Memory of the Shoah. She demonstrated strong autonomy, initiative, work ethic, and adaptability, while integrating seamlessly into the team with discretion and kindness. ',
           quoteBold:
-            'J’ai suivi son parcours remarquable et ne peux que la recommander dans le cadre de son insertion professionnelle.',
+            'I have followed her remarkable journey and can only recommend her as she steps into her professional career.',
           quoteClose: '”',
           quoteAuthor: 'Isabelle Dubois',
           quoteRole:
@@ -264,9 +264,9 @@ export function FmsPage({ lang, onNavigate, onOpenLightbox }: FmsPageProps) {
           </div>
 
           <blockquote className="lg:col-span-5 rounded-2xl border border-[#8E5D6E]/40 bg-white p-6 md:p-8 flex flex-col justify-between gap-6">
-            <p className="text-sm leading-relaxed text-[#2C2B28]">
+            <p className="font-serif italic text-[15px] sm:text-base leading-relaxed text-[#4A4742]">
               {t.quotePrefix}
-              <strong className="font-semibold text-[#141517]">
+              <strong className="font-bold text-[#141517]">
                 {t.quoteBold}
               </strong>
               {t.quoteClose}

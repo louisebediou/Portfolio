@@ -200,7 +200,7 @@ export function EngagementsPage({
               src={IMAGES.fdnuLogo}
               alt="Logo de la Fédération pour la Diplomatie et les Nations Unies (FDNU)"
               fallbackTitle="FDNU · Relations Internationales"
-              className="w-full h-72 sm:h-80 object-contain bg-white p-6 border-b border-[#E5E2DC]"
+              className="w-full h-80 sm:h-[26rem] object-contain bg-white p-6 border-b border-[#E5E2DC]"
               onZoom={() =>
                 onOpenLightbox({
                   src: IMAGES.fdnuLogo,

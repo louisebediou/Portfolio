@@ -107,7 +107,6 @@ export default function App() {
             lang={lang}
             onNavigate={handleNavigate}
             onOpenLightbox={setLightboxMedia}
-            onOpenProclamation={() => setDocModal('proclamation')}
           />
         )}
         {activePage === 'fms' && (

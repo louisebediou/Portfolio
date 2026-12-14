@@ -38,6 +38,7 @@ export function LaCroixPage({
                   src: IMAGES.laCroixBundle,
                   alt: "Bi-monthly 360° campaigns — La Croix L'Hebdo + Notre Temps Jeux bundle",
                   caption: "360° Bundle · La Croix L'Hebdo + Notre Temps Jeux",
+                  imgClass: 'w-full h-auto rounded-lg',
                 },
               ],
             },
@@ -49,6 +50,7 @@ export function LaCroixPage({
                   src: IMAGES.laCroixKpis,
                   alt: 'La Croix email open rate KPIs',
                   caption: 'Email Open Rate KPIs',
+                  imgClass: 'w-full h-auto rounded-lg',
                 },
               ],
             },
@@ -60,6 +62,7 @@ export function LaCroixPage({
                   src: IMAGES.laCroixLanding,
                   alt: 'Optimized La Croix subscription landing page',
                   caption: 'Subscription Landing Page',
+                  imgClass: 'w-full h-64 sm:h-72 object-cover object-top rounded-lg',
                 },
               ],
             },
@@ -71,23 +74,26 @@ export function LaCroixPage({
                   src: IMAGES.laCroixBriefs,
                   alt: 'Tracking 60+ design briefs on GitLab',
                   caption: '60+ Design Briefs',
+                  imgClass: 'w-full h-64 sm:h-72 object-cover object-top rounded-lg',
                 },
               ],
             },
             {
               title: 'E-Commerce & Online Store',
-              body: 'Contributed to operational management of the online store (Sylius). Wrote sales pitches, created and updated product pages, and managed offer redirect links ahead of and during commercial operations.',
+              body: 'Contribution to operational management of the online store (Sylius). Drafting of sales pitches, creation and updating of product pages, and management of offer redirect links ahead of and following commercial operations.',
               fullWidth: true,
               media: [
                 {
                   src: IMAGES.laCroixPrimo,
                   alt: 'La Croix Primo digital offer visual',
                   caption: 'Digital offer « primo »',
+                  imgClass: 'w-full h-auto rounded-lg',
                 },
                 {
                   src: IMAGES.laCroixEssentiel,
                   alt: 'La Croix Essentielle digital offer visual',
                   caption: 'Digital offer « essentielle »',
+                  imgClass: 'w-full h-auto rounded-lg',
                 },
               ],
             },
@@ -103,12 +109,12 @@ export function LaCroixPage({
           takeawayTitle: 'Key Takeaways',
           takeawayParagraphs: [
             'This internship introduced me to subscription marketing, where every decision is measurable: a message, price, or headline is tested and then refined based on live results.',
-            'I also learned how to align teams with very different workflows—marketing, sales, and designers. After two internships in small organizations, it was an invaluable immersion into a major press group and its processes.',
+            'I also learned how to align teams with very different workflows: marketing, sales, and designers. After two internships in small organizations, it was an invaluable immersion into a major press group and its processes.',
           ],
           quotePrefix:
-            '“Dès les premiers jours de son stage de 6 mois, Louise a cerné et pris en main ses missions avec beaucoup d’autonomie, dans un secteur nouveau pour elle. [...] Elle est devenue très rapidement une membre à part entière de notre équipe marketing, sur qui nous pouvions compter. [...] ',
+            '“From the very first days of her 6-month internship, Louise grasped and took ownership of her responsibilities with great autonomy, in a sector that was brand new to her. [...] She very quickly became a full-fledged member of our marketing team, someone we could truly rely on. [...] ',
           quoteBold:
-            'nous l’aurions bien gardée à nos côtés comme cheffe de produit, je vous recommande vivement ce profil pépite !”',
+            'we would gladly have kept her alongside us as a product manager—I wholeheartedly recommend this standout talent!”',
           quoteAuthor: 'Solenn Bersauter',
           quoteRole: 'E-commerce / Marketing & Communication Manager, Bayard',
           nextLabel: 'Next internship · Wind Support NYC (2024)',
@@ -134,6 +140,7 @@ export function LaCroixPage({
                   src: IMAGES.laCroixBundle,
                   alt: "Campagnes 360° bi-mensuelles — Offre bundle La Croix L'Hebdo + Notre Temps Jeux",
                   caption: "Bundle La Croix L'Hebdo + Notre Temps Jeux",
+                  imgClass: 'w-full h-auto rounded-lg',
                 },
               ],
             },
@@ -145,6 +152,7 @@ export function LaCroixPage({
                   src: IMAGES.laCroixKpis,
                   alt: "Performances et taux d'ouverture emailing La Croix",
                   caption: 'KPIs Ouverture Emailing',
+                  imgClass: 'w-full h-auto rounded-lg',
                 },
               ],
             },
@@ -156,6 +164,7 @@ export function LaCroixPage({
                   src: IMAGES.laCroixLanding,
                   alt: "Landing page d'abonnement La Croix optimisée",
                   caption: 'Landing Page Abonnement',
+                  imgClass: 'w-full h-64 sm:h-72 object-cover object-top rounded-lg',
                 },
               ],
             },
@@ -167,23 +176,26 @@ export function LaCroixPage({
                   src: IMAGES.laCroixBriefs,
                   alt: 'Suivi des 60+ briefs graphistes sur GitLab',
                   caption: '60+ briefs graphiste',
+                  imgClass: 'w-full h-64 sm:h-72 object-cover object-top rounded-lg',
                 },
               ],
             },
             {
               title: 'E-commerce et boutique en ligne',
-              body: "Participation à la gestion opérationnelle de la boutique (Sylius). J'ai rédigé des argumentaires de vente, créé et mis à jour des fiches produits et géré les liens de redirection associés aux offres, en préparation et en suivi des opérations commerciales.",
+              body: "Participation à la gestion opérationnelle de la boutique (Sylius). Rédaction d'argumentaires de vente, création et mise à jour de fiches produits, et gestion des liens de redirection associés aux offres, en préparation et en suivi des opérations commerciales.",
               fullWidth: true,
               media: [
                 {
                   src: IMAGES.laCroixPrimo,
                   alt: 'Visuel Offre numérique Primo La Croix',
                   caption: 'Offre numérique « primo »',
+                  imgClass: 'w-full h-auto rounded-lg',
                 },
                 {
                   src: IMAGES.laCroixEssentiel,
                   alt: 'Visuel Offre numérique Essentielle La Croix',
                   caption: 'Offre numérique « essentielle »',
+                  imgClass: 'w-full h-auto rounded-lg',
                 },
               ],
             },
@@ -311,7 +323,7 @@ export function LaCroixPage({
                           src={item.src}
                           alt={item.alt}
                           fallbackTitle={item.caption}
-                          className="w-full h-64 sm:h-72 object-cover object-top rounded-lg"
+                          className={item.imgClass}
                           onZoom={() =>
                             onOpenLightbox({
                               src: item.src,
@@ -355,9 +367,9 @@ export function LaCroixPage({
           </div>
 
           <blockquote className="lg:col-span-5 rounded-2xl border border-[#8E5D6E]/40 bg-white p-6 md:p-8 flex flex-col justify-between gap-6">
-            <p className="text-sm leading-relaxed text-[#2C2B28]">
+            <p className="font-serif italic text-[15px] sm:text-base leading-relaxed text-[#4A4742]">
               {t.quotePrefix}
-              <strong className="font-semibold text-[#141517]">
+              <strong className="font-bold text-[#141517]">
                 {t.quoteBold}
               </strong>
             </p>
